@@ -29,17 +29,6 @@
 <h2>Il lavoro elettrico dipende dalla strada?</h2>
 <p class="goal">Lavoro, energia potenziale, differenza di potenziale · Prevedere e calcolare il segno del lavoro e della variazione di energia potenziale.</p></header>
 <div class="screen">
-<div class="question">
-<h3>Prima di calcolare</h3>
-<p>Due corrieri trasportano la stessa carica da A a B fra due piastre. Uno va dritto, l’altro fa il giro dell’isolato. Su quale carica il campo compie più lavoro?</p><label class="screen">Prima di usare il modello, ordina i due percorsi per lavoro e scrivi che cosa cambieresti nella previsione se la carica fosse negativa.<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
-</div>
-<h3>Esplora il modello</h3>
-<div class="lab screen" data-lab="lavoro">
-<h4>Il corriere e l’isolato</h4>
-<p>Confronta i due percorsi e leggi il contributo dei singoli tratti. Poi inverti il segno della carica e sposta B sulla stessa verticale di A. Quali grandezze cambiano segno? Quali si annullano?</p>
-<form><label>Percorso <select name="via"><option value="diretto">Diretto</option><option value="giro">Giro dell’isolato</option></select></label><label>Carica <select name="q"><option value="2">+2 μC</option><option value="-2">−2 μC</option></select></label><label>Spostamento orizzontale Δx (m) <input name="dx" type="range" min="0" max="0.5" step="0.05" value="0.35"> <span class="range-value" aria-hidden="true">0.35</span></label><button type="reset">Ripristina valori</button>
-</form><svg viewBox="0 0 660 300" role="img" aria-label="Percorsi della carica in un campo uniforme"></svg><output aria-live="polite"></output><noscript>Per interagire con il modello abilita JavaScript.</noscript>
-</div>
 <h3 id="teoria-1">Formalizziamo</h3>
 <p class="book lesson-theory"><b>Teoria nel Cutnell</b><span class="theory-main">Cap. 18, pp. 43–44 · Lavoro e variazione di energia potenziale.</span><span class="theory-aside">p. 46 · Primo richiamo alla differenza di potenziale.</span>
 </p>
@@ -78,6 +67,7 @@
 <section class="theory-cycle">
 <h4>Un bilancio, due punti di vista</h4>
 <p>Se lasci libera una carica e il campo è l’unica forza che fa lavoro, l’energia cinetica cresce quando U diminuisce. Se invece tu sposti la carica lentamente, mantenendo trascurabile la <mark class="key-term">variazione di energia cinetica</mark>, il tuo lavoro compensa quello del campo. In questo caso <strong>lavoro dell’agente esterno = ΔU</strong>.</p>
+<p>La <strong>differenza di potenziale</strong> da A a B è ΔV = V<sub>B</sub> − V<sub>A</sub>. Indica la variazione di energia potenziale per unità di carica di prova, perciò ΔV = ΔU/q₀ = −W/q₀. Si misura in volt (1 V = 1 J/C). Il valore di ΔV dipende dal campo e dai punti scelti. Per ricavare ΔU si moltiplica ΔV per la carica con il suo segno.</p>
 <p><strong>Controllo di segno.</strong> Campo verso destra, carica negativa spostata verso destra: il campo tira verso sinistra, W è negativo e U aumenta. Il potenziale diminuisce andando verso destra, perché la mappa di V resta la stessa qualunque carica scegli di usare.</p>
 </section>
 </div><aside class="story">
@@ -93,6 +83,17 @@
 <li>W = (2,0 × 10⁻⁶)(400)(0,30) = +2,4 × 10⁻⁴ J.</li>
 <li>ΔU = −2,4 × 10⁻⁴ J e ΔV = −120 V. Invertendo q, W e ΔU si invertono.</li>
 </ol>
+</div>
+<div class="question">
+<h3>Prima di usare il modello</h3>
+<p>Due corrieri trasportano la stessa carica da A a B fra due piastre. Uno va dritto, l’altro fa il giro dell’isolato. Su quale carica il campo compie più lavoro?</p><label class="screen">Prima di usare il modello, ordina i due percorsi per lavoro e scrivi che cosa cambieresti nella previsione se la carica fosse negativa.<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
+</div>
+<h3>Metti alla prova le idee</h3>
+<div class="lab screen" data-lab="lavoro">
+<h4>Il corriere e l’isolato</h4>
+<p>Confronta i due percorsi e leggi il contributo dei singoli tratti. Poi inverti il segno della carica e sposta B sulla stessa verticale di A. Quali grandezze cambiano segno? Quali si annullano?</p>
+<form><label>Percorso <select name="via"><option value="diretto">Diretto</option><option value="giro">Giro dell’isolato</option></select></label><label>Carica <select name="q"><option value="2">+2 μC</option><option value="-2">−2 μC</option></select></label><label>Spostamento orizzontale Δx (m) <input name="dx" type="range" min="0" max="0.5" step="0.05" value="0.35"> <span class="range-value" aria-hidden="true">0.35</span></label><button type="reset">Ripristina valori</button>
+</form><svg viewBox="0 0 660 300" role="img" aria-label="Percorsi della carica in un campo uniforme"></svg><output aria-live="polite"></output><noscript>Per interagire con il modello abilita JavaScript.</noscript>
 </div>
 </div>
 <section class="book-bank" id="libro-1">

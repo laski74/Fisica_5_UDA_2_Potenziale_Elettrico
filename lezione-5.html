@@ -29,18 +29,6 @@
 <h2>Come si fa spazio alla carica?</h2>
 <p class="goal">Capacità, armature e dielettrico · Calcolare capacità e carica e identificare quale grandezza rimane fissata.</p></header>
 <div class="screen">
-<div class="question">
-<h3>Prima di calcolare</h3>
-<p>Un condensatore contiene due armature separate da un isolante. Raddoppiare la distanza fa raddoppiare o dimezzare la capacità? Che cosa cambia se è ancora collegato alla batteria?</p><label class="screen">Completa due righe prima di usare il modello: «collegato, resta costante…» e «isolato dopo il distacco, resta costante…».<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
-</div>
-<h3>Esplora il modello</h3>
-<div class="lab screen" data-lab="capacita">
-<h4>Il condominio delle armature</h4>
-<p>Parti dai valori iniziali. Raddoppia d con la batteria collegata e poi ripeti passando a condensatore isolato prima di cambiare d. Confronta C, Q, V, E. Ripeti inserendo il dielettrico.</p>
-<form><label>Vincolo <select name="modo"><option value="batteria">Batteria collegata</option><option value="isolato">Isolato dopo il distacco</option></select></label><label>Area A (cm²) <input name="a" type="range" min="50" max="250" step="25" value="100"> <span class="range-value" aria-hidden="true">100</span></label><label>Distanza d (mm) <input name="d" type="range" min="0.5" max="3.5" step="0.25" value="1"> <span class="range-value" aria-hidden="true">1</span></label><label>Dielettrico <select name="er"><option value="1">Vuoto (εᵣ = 1)</option><option value="2">εᵣ = 2</option><option value="4">εᵣ = 4</option></select></label><button type="reset">Ripristina valori</button>
-</form><svg viewBox="0 0 660 300" role="img" aria-label="Condensatore piano e armature"></svg><output aria-live="polite"></output>
-<p class="book">Stato iniziale di riferimento per l’isolamento: A = 100 cm², d = 1 mm, vuoto, Vc = 12 V. La distanza nel disegno è indicativa.</p><noscript>Per interagire con il modello abilita JavaScript.</noscript>
-</div>
 <h3 id="teoria-5">Formalizziamo</h3>
 <p class="book lesson-theory"><b>Teoria nel Cutnell</b><span class="theory-main">Cap. 18, pp. 54–56 · Capacità, condensatore piano e dielettrico.</span><span class="theory-aside">p. 57, esempio 7 · Applicazione alla tastiera.</span>
 </p>
@@ -87,6 +75,18 @@
 <li>Q = CV ≈ 2,12 nC.</li>
 <li>E ≈ 1,2 × 10⁴ N/C. Un dielettrico con εᵣ = 3 triplica C.</li>
 </ol>
+</div>
+<div class="question">
+<h3>Prima di usare il modello</h3>
+<p>Un condensatore contiene due armature separate da un isolante. Raddoppiare la distanza fa raddoppiare o dimezzare la capacità? Che cosa cambia se è ancora collegato alla batteria?</p><label class="screen">Completa due righe prima di usare il modello: «collegato, resta costante…» e «isolato dopo il distacco, resta costante…».<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
+</div>
+<h3>Metti alla prova le idee</h3>
+<div class="lab screen" data-lab="capacita">
+<h4>Il condominio delle armature</h4>
+<p>Parti dai valori iniziali. Raddoppia d con la batteria collegata e poi ripeti passando a condensatore isolato prima di cambiare d. Confronta C, Q, V, E. Ripeti inserendo il dielettrico.</p>
+<form><label>Vincolo <select name="modo"><option value="batteria">Batteria collegata</option><option value="isolato">Isolato dopo il distacco</option></select></label><label>Area A (cm²) <input name="a" type="range" min="50" max="250" step="25" value="100"> <span class="range-value" aria-hidden="true">100</span></label><label>Distanza d (mm) <input name="d" type="range" min="0.5" max="3.5" step="0.25" value="1"> <span class="range-value" aria-hidden="true">1</span></label><label>Dielettrico <select name="er"><option value="1">Vuoto (εᵣ = 1)</option><option value="2">εᵣ = 2</option><option value="4">εᵣ = 4</option></select></label><button type="reset">Ripristina valori</button>
+</form><svg viewBox="0 0 660 300" role="img" aria-label="Condensatore piano e armature"></svg><output aria-live="polite"></output>
+<p class="book">Stato iniziale di riferimento per l’isolamento: A = 100 cm², d = 1 mm, vuoto, Vc = 12 V. La distanza nel disegno è indicativa.</p><noscript>Per interagire con il modello abilita JavaScript.</noscript>
 </div>
 </div>
 <section class="book-bank" id="libro-5">

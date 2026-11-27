@@ -29,18 +29,6 @@
 <h2>Una mappa dei volt</h2>
 <p class="goal">Potenziale, differenza di potenziale, equipotenziali · Passare dal potenziale al lavoro e leggere direzione e intensità del campo da una mappa.</p></header>
 <div class="screen">
-<div class="question">
-<h3>Prima di calcolare</h3>
-<p>Su una mappa quotata, camminare lungo una curva di livello è un po’ come muovere una carica su un’equipotenziale. Che cosa rimane costante? Quali frecce disegneresti sulla mappa?</p><label class="screen">Al centro fra due sorgenti opposte dello stesso modulo prevedi separatamente il segno di V e il verso di E.<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
-</div>
-<h3>Esplora il modello</h3>
-<div class="lab screen" data-lab="potenziale">
-<h4>Cartografia dei volt</h4>
-<p>Confronta il dipolo con due cariche positive. Leggi V ed E nel punto P. Sposta P lungo l’asse verticale passante per il centro nel caso del dipolo. Che cosa succede a V? Osserva le frecce rispetto alle curve.</p>
-<form><label>Sorgenti <select name="sorgenti"><option value="dipole">Dipolo</option><option value="equal">Due positive</option><option value="one">Una positiva</option></select></label><label>Ascissa di P (m) <input name="x" type="range" min="-1.2" max="1.2" step="0.05" value="0"> <span class="range-value" aria-hidden="true">0</span></label><label>Ordinata di P (m) <input name="y" type="range" min="-0.55" max="0.55" step="0.05" value="0.25"> <span class="range-value" aria-hidden="true">0.25</span></label><button type="reset">Ripristina valori</button>
-</form><svg viewBox="0 0 660 300" role="img" aria-label="Curve equipotenziali e vettori di campo"></svg><output aria-live="polite"></output>
-<p class="book">Curve a potenziale negativo tratteggiate in blu, positive in arancio, curva a zero più spessa. I vettori del campo sono in verde e la freccia più spessa indica E in P.</p><noscript>Per interagire con il modello abilita JavaScript.</noscript>
-</div>
 <h3 id="teoria-4">Formalizziamo</h3>
 <p class="book lesson-theory"><b>Teoria nel Cutnell</b><span class="theory-main">Cap. 18 · pp. 46–48 potenziale, differenza di potenziale ed elettronvolt; pp. 49–50 potenziale di cariche puntiformi; pp. 50–51 equipotenziali.</span><span class="theory-aside">Facoltativi · pp. 52–53 (esempio 5) dal potenziale al campo; pp. 53–54 circuitazione.</span>
 </p>
@@ -103,6 +91,18 @@
 <li>V(P) ≈ −45 V rispetto all’infinito.</li>
 <li>Se porti lentamente +2,0 nC dall’infinito a P, ΔU = qV(P) ≈ −9,0 × 10⁻⁸ J e il campo compie lavoro positivo.</li>
 </ol>
+</div>
+<div class="question">
+<h3>Prima di usare il modello</h3>
+<p>Su una mappa quotata, camminare lungo una curva di livello è un po’ come muovere una carica su un’equipotenziale. Che cosa rimane costante? Quali frecce disegneresti sulla mappa?</p><label class="screen">Al centro fra due sorgenti opposte dello stesso modulo prevedi separatamente il segno di V e il verso di E.<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
+</div>
+<h3>Metti alla prova le idee</h3>
+<div class="lab screen" data-lab="potenziale">
+<h4>Cartografia dei volt</h4>
+<p>Confronta il dipolo con due cariche positive. Leggi V ed E nel punto P. Sposta P lungo l’asse verticale passante per il centro nel caso del dipolo. Che cosa succede a V? Osserva le frecce rispetto alle curve.</p>
+<form><label>Sorgenti <select name="sorgenti"><option value="dipole">Dipolo</option><option value="equal">Due positive</option><option value="one">Una positiva</option></select></label><label>Ascissa di P (m) <input name="x" type="range" min="-1.2" max="1.2" step="0.05" value="0"> <span class="range-value" aria-hidden="true">0</span></label><label>Ordinata di P (m) <input name="y" type="range" min="-0.55" max="0.55" step="0.05" value="0.25"> <span class="range-value" aria-hidden="true">0.25</span></label><button type="reset">Ripristina valori</button>
+</form><svg viewBox="0 0 660 300" role="img" aria-label="Curve equipotenziali e vettori di campo"></svg><output aria-live="polite"></output>
+<p class="book">Curve a potenziale negativo tratteggiate in blu, positive in arancio, curva a zero più spessa. I vettori del campo sono in verde e la freccia più spessa indica E in P.</p><noscript>Per interagire con il modello abilita JavaScript.</noscript>
 </div>
 </div>
 <section class="book-bank" id="libro-4">
