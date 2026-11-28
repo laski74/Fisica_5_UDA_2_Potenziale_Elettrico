@@ -2,7 +2,7 @@
 <html lang="it">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Fisica · Campo elettrico e potenziale · L3 · Quanto costa montare tre cariche?</title><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23184939'/%3E%3Cpath d='M23 14v36m18-36v36M6 32h17m18 0h17' stroke='%23daf7e5' stroke-width='5'/%3E%3Cpath d='M9 12h10m-5-5v10m32 0h10' stroke='%23ffc282' stroke-width='3'/%3E%3C/svg%3E"><link rel="stylesheet" href="stile.css"><script>window.MathJax={options:{enableMenu:false}};</script><script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script><script defer src="interazioni.js"></script><script defer src="simulazioni.js"></script>
 
-</head>
+<link rel="stylesheet" href="fumetti/fumetti.css"><script defer src="fumetti/fumetti.js"></script></head>
 <body class="student study-edition inner-page"><a href="#contenuto" class="skip">Vai al contenuto</a>
 <header class="hero">
 <div class="wrap hero-layout">
@@ -16,7 +16,7 @@
 </header>
 <div class="dock">
 <div class="wrap">
-<nav class="nav" aria-label="Indice dell’UDA"><a href="index.html">La rotta</a><a href="lezione-1.html">L1</a><a href="lezione-2.html">L2</a><a href="lezione-3.html" aria-current="page">L3</a><a href="lezione-4.html">L4</a><a href="lezione-5.html">L5</a><a href="lezione-6.html">L6</a><a href="esercizi.html">Esercizi</a><a href="mappa.html">Mappa</a><a href="formule.html">Formule</a><a href="facoltativi.html">Facoltativi</a><a href="autoverifica.html">Autoverifica</a></nav>
+<nav class="nav" aria-label="Indice dell’UDA"><a href="index.html">La rotta</a><a href="lezione-1.html">L1</a><a href="lezione-2.html">L2</a><a href="lezione-3.html" aria-current="page">L3</a><a href="lezione-4.html">L4</a><a href="lezione-5.html">L5</a><a href="lezione-6.html">L6</a><a href="esercizi.html">Esercizi</a><a href="mappa.html">Mappa</a><a href="formule.html">Formule</a><a href="facoltativi.html">Facoltativi</a><a href="flashcard.html">Flashcard</a><a href="allenamento.html">Allenamento</a><a href="autoverifica.html">Autoverifica</a></nav>
 <div class="tools"><label>Classe <select id="classe"><option>5CLL</option><option>5DSU</option></select></label><button id="dsa" type="button" aria-pressed="false">DSA/BES</button><button type="button" data-details="hint" data-label="aiuti">Apri aiuti</button><button type="button" data-details="solution" data-label="soluzioni">Apri soluzioni</button><button id="dark" type="button" aria-pressed="false">Tema DARK</button><button id="print" type="button">Stampa la lezione</button><a href="consegne.html">Tutte le consegne</a>
 </div>
 </div>
@@ -29,7 +29,18 @@
 <h2>Quanto costa montare tre cariche?</h2>
 <p class="goal">Energia potenziale di coppia e di sistema · Calcolare U sommando ogni coppia una volta, con distanze e segni corretti.</p></header>
 <div class="screen">
-<h3 id="teoria-3">Formalizziamo</h3>
+<p class="recall"><strong>Domande e correzione · 8′</strong> Correggi il flusso netto. Spiega perché una carica esterna può cambiare il campo sulla superficie.</p><h3 id="teoria-3">Definizioni da scrivere</h3><dl class="dettato"><dt>Energia di una coppia</dt><dd>Per due cariche puntiformi nel vuoto, U = kq₁q₂/r. Si legge «costante di Coulomb per il prodotto algebrico delle cariche diviso per la distanza». Lo zero è a distanza infinita.</dd><dt>Energia di un sistema</dt><dd>L’energia potenziale di un sistema di cariche puntiformi è la somma dei contributi di tutte le coppie distinte. Con zero a separazione infinita coincide con il lavoro esterno necessario ad assemblare il sistema quasi staticamente.</dd></dl><div class="example">
+<h3>Esempio svolto</h3>
+<p>Tre cariche +2,0 μC, +2,0 μC e −1,0 μC ai vertici di un triangolo equilatero di lato 0,30 m.</p>
+<ol>
+<li>I tre prodotti in μC² sono +4, −2, −2.</li>
+<li>Le tre distanze sono uguali. La somma dei prodotti è zero, quindi U totale = 0 con lo zero all’infinito.</li>
+<li>Su ciascuna carica possono comunque agire forze. Il valore di U è una somma, quindi può annullarsi per compensazione.</li>
+</ol>
+</div></div><h3 id="guidato-3">Esercizio guidato</h3><article class="task"><h4>Primo tentativo</h4><p>Due cariche +2,0 μC e −3,0 μC si trovano a 0,20 m. Calcola U con zero all’infinito. Quanto vale il lavoro esterno per separarle lentamente fino a distanza infinita?</p>
+<label class="screen">Il tuo svolgimento<textarea rows="3"></textarea></label>
+<span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
+<details class="hint"><summary>Aiuto 1</summary><p>Moltiplica le cariche coi loro segni dopo la conversione in coulomb.</p></details><details class="hint"><summary>Aiuto 2</summary><p>Calcola ΔU = U finale − U iniziale.</p></details><details class="solution"><summary>Controlla lo svolgimento</summary><p>U ≈ −0,27 J. Per separarle lentamente il lavoro esterno è ΔU ≈ +0,27 J.</p></details></article><div data-fumetto="coppie"></div><div class="screen"><h3>Teoria e figure del manuale</h3>
 <p class="book lesson-theory"><b>Teoria nel Cutnell</b><span class="theory-main">Cap. 18, pp. 44–45 · Energia di una coppia e di più cariche.</span><span class="theory-aside">A p. 45, esempio 1 sulle tre coppie.</span>
 </p>
 <div class="theory-expanded">
@@ -64,33 +75,13 @@
 <p>Nel modello coulombiano, protone ed elettrone separati hanno U prossima a zero. Avvicinarli rende U negativa. Nell’atomo reale l’energia totale comprende anche l’energia cinetica. Questo distingue il valore di U richiesto dal n. 9 di p. 78 dall’energia che si associa allo stato fondamentale dell’idrogeno.</p>
 <p class="source"><a target="_blank" rel="noopener" href="immagini/78.png">Verifica del capitolo, p. 78 n. 9</a>
 </p></aside>
-<div class="example">
-<h3>Esempio svolto</h3>
-<p>Tre cariche +2,0 μC, +2,0 μC e −1,0 μC ai vertici di un triangolo equilatero di lato 0,30 m.</p>
-<ol>
-<li>I tre prodotti in μC² sono +4, −2, −2.</li>
-<li>Le tre distanze sono uguali. La somma dei prodotti è zero, quindi U totale = 0 con lo zero all’infinito.</li>
-<li>Su ciascuna carica possono comunque agire forze. Il valore di U è una somma, quindi può annullarsi per compensazione.</li>
-</ol>
-</div>
-<div class="question">
-<h3>Prima di usare il modello</h3>
-<p>Tre cariche arrivano da molto lontano. Se cambi l’ordine in cui le porti ai vertici, il lavoro esterno totale cambia?</p><label class="screen">Prevedi il segno dell’energia per due cariche opposte. Per il triangolo, elenca prima tutte le coppie.<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
-</div>
-<h3>Metti alla prova le idee</h3>
-<div class="lab screen" data-lab="coppie">
-<h4>Il trasloco delle cariche</h4>
-<p>Cambia il segno della terza carica, poi varia la distanza dal centro della base. Spiega quale contributo cambia maggiormente e trova un caso con energia totale negativa.</p>
-<form><label>Carica al vertice <select name="q3"><option value="-1">−1 μC</option><option value="-2">−2 μC</option><option value="1">+1 μC</option><option value="2">+2 μC</option></select></label><label>Altezza del triangolo (m) <input name="altezza" type="range" min="0.12" max="0.58" step="0.02" value="0.32"> <span class="range-value" aria-hidden="true">0.32</span></label><button type="reset">Ripristina valori</button>
-</form><svg viewBox="0 0 660 300" role="img" aria-label="Tre cariche ai vertici di un triangolo"></svg><output aria-live="polite"></output>
-<p class="book">Le lunghezze numeriche sono calcolate dalla geometria del triangolo. Il disegno è schematico.</p><noscript>Per interagire con il modello abilita JavaScript.</noscript>
-</div>
+
 </div>
 <section class="book-bank" id="libro-3">
 <div class="section-heading">
 <div>
 <p class="kicker">Cutnell · Zanichelli</p>
-<h3>Esercizi del libro</h3>
+<h3>Autonomia in classe e compiti sul libro</h3>
 </div>
 </div>
 <p class="screen">Apri la pagina indicata per leggere dati e figure. Quelli segnati Aula e Casa fanno parte della rotta. Gli altri servono per recuperare o allenarti.</p>
@@ -164,7 +155,7 @@
 </details>
 <details class="solution">
 <summary>Verifica lo svolgimento</summary>
-<p>W = kq²(1/(0,500√2 m) − 1/(0,500 m)) ≈ −4,7 × 10⁻² J. Il campo si oppone all’avvicinamento.</p>
+<p>L = kq²(1/(0,500√2 m) − 1/(0,500 m)) ≈ −4,7 × 10⁻² J. Il campo si oppone all’avvicinamento.</p>
 </details>
 </article>
 <article id="libro-18-11" class="task book-task is-sfida">
@@ -187,7 +178,7 @@
 </article>
 </div>
 </section>
-<h3>Allenamento senza manuale</h3>
+<h3>Alternativa senza manuale</h3>
 <article class="task">
 <h4>C1 · In classe</h4>
 <p>Due cariche +2,0 μC e −3,0 μC passano da 0,30 m a 0,60 m. Calcola U iniziale, U finale, ΔU e il lavoro del campo.</p><label class="screen">Il tuo svolgimento<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
@@ -201,7 +192,7 @@
 </details>
 <details class="solution">
 <summary>Controlla la soluzione</summary>
-<p>Uᵢ ≈ −0,180 J, U𝒻 ≈ −0,0899 J. ΔU ≈ +0,0899 J, W ≈ −0,0899 J.</p>
+<p>Uᵢ ≈ −0,180 J, U𝒻 ≈ −0,0899 J. ΔU ≈ +0,0899 J, L ≈ −0,0899 J.</p>
 </details>
 </article>
 <article class="task">
@@ -252,7 +243,19 @@
 <p>12, 13, 23. Ogni interazione appartiene a una coppia non ordinata e compare una sola volta.</p>
 </details>
 </article>
-</section><nav class="page-sequence" aria-label="Progressione delle lezioni"><a class="pill-link" href="lezione-2.html">← Lezione 2</a><a class="pill-link" href="lezione-4.html">Lezione 4 →</a></nav>
+<details class="screen laboratorio"><summary>Laboratorio facoltativo · fai una previsione e provala</summary><div class="question">
+<h3>Prima di usare il modello</h3>
+<p>Tre cariche arrivano da molto lontano. Se cambi l’ordine in cui le porti ai vertici, il lavoro esterno totale cambia?</p><label class="screen">Prevedi il segno dell’energia per due cariche opposte. Per il triangolo, elenca prima tutte le coppie.<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
+</div>
+<h3>Metti alla prova le idee</h3>
+<div class="lab screen" data-lab="coppie">
+<h4>Il trasloco delle cariche</h4>
+<p>Cambia il segno della terza carica, poi varia la distanza dal centro della base. Spiega quale contributo cambia maggiormente e trova un caso con energia totale negativa.</p>
+<form><label>Carica al vertice <select name="q3"><option value="-1">−1 μC</option><option value="-2">−2 μC</option><option value="1">+1 μC</option><option value="2">+2 μC</option></select></label><label>Altezza del triangolo (m) <input name="altezza" type="range" min="0.12" max="0.58" step="0.02" value="0.32"> <span class="range-value" aria-hidden="true">0.32</span></label><button type="reset">Ripristina valori</button>
+</form><svg viewBox="0 0 660 300" role="img" aria-label="Tre cariche ai vertici di un triangolo"></svg><output aria-live="polite"></output>
+<p class="book">Le lunghezze numeriche sono calcolate dalla geometria del triangolo. Il disegno è schematico.</p><noscript>Per interagire con il modello abilita JavaScript.</noscript>
+</div>
+</details></section><nav class="page-sequence" aria-label="Progressione delle lezioni"><a class="pill-link" href="lezione-2.html">← Lezione 2</a><a class="pill-link" href="lezione-4.html">Lezione 4 →</a></nav>
 </main>
 </body>
 </html>

@@ -1,0 +1,55 @@
+.fumetto {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
+  align-items: start;
+  gap: 1rem;
+  margin-block: 1.4rem;
+  padding: clamp(.75rem, 2vw, 1.2rem);
+  border: 1px solid var(--rule);
+  border-left: .28rem solid var(--teal);
+  border-radius: .75rem;
+  background: var(--teal-bg);
+}
+.fumetto h3 { grid-column: 1 / -1; margin: 0; }
+.fumetto figure { margin: 0; }
+.fumetto canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--rule);
+  border-radius: .5rem;
+}
+.fumetto figcaption {
+  margin-top: .45rem;
+  color: var(--sub);
+  font-size: .92em;
+}
+.fumetto .battuta {
+  max-width: 58ch;
+  padding: .6rem .8rem;
+  margin-bottom: .55rem;
+  border-radius: .28rem .75rem .75rem;
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  color: var(--ink);
+}
+.fumetto .battuta:nth-child(2) {
+  margin-inline-start: .8rem;
+  border-radius: .75rem .28rem .75rem .75rem;
+}
+.fumetto .battuta strong { color: var(--teal); }
+.fumetto details .battuta { margin-top: .5rem; }
+.fumetto button { margin: .25rem .4rem .25rem 0; }
+.fumetto-scelte { display: flex; flex-wrap: wrap; margin-top: -.5rem; }
+.fumetto .fumetto-riscontro {
+  color: var(--ink);
+  font-size: .92em;
+  margin: .35rem 0;
+}
+.fumetto .fumetto-riscontro:empty { margin: 0; }
+@media (max-width: 47rem) {
+  .fumetto { grid-template-columns: minmax(0, 1fr); }
+}
+@media print {
+  .fumetto { display: none !important; }
+}

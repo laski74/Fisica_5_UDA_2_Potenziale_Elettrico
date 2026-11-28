@@ -105,7 +105,7 @@
           '<path d="'+path+'" class="pathline"/>'+charge(130,195,q,14)+
           '<circle cx="'+bx+'" cy="111" r="6" fill="var(--ink)"/>'+text(111,225,'A')+text(bx+12,109,'B')+
           text(40,284,'Δx = '+format(dx)+' m · Δy = '+format(dy)+' m'),
-        result:'q = '+format(q)+' μC · W = '+format(work*1000)+' mJ · ΔU = '+format(-work*1000)+' mJ · ΔV = '+format(dV)+' V. '+pause
+        result:'q₀ = '+format(q)+' μC · L da A a B = '+format(work*1000)+' mJ · ΔU = '+format(-work*1000)+' mJ · ΔV = '+format(dV)+' V. '+pause
       };
     },
     campo(form) {
@@ -120,7 +120,7 @@
         drawing:marker('field-dir')+marker('field-probe','plus')+grid()+
           '<circle cx="330" cy="155" r="'+radius*scale+'" fill="none" stroke="var(--amber)" stroke-width="3" stroke-dasharray="8 6"/>'+
           curves+drawCharges(charges)+probe(x,y,field,'field-probe'),
-        result:'E(P) = '+format(field?.m??0)+' N/C. '+(boundary?'Una sorgente è sul bordo o molto vicina. Sposta la superficie prima di confrontare i flussi.':'Q interna = '+format(qin)+' nC · flusso netto uscente = '+format(qin*1e-9/epsilon)+' N·m²/C.')
+        result:'E(P) = '+format(field?.m??0)+' N/C. '+(boundary?'Una sorgente è sul bordo o molto vicina. Sposta la superficie prima di confrontare i flussi.':'Q racchiusa = '+format(qin)+' nC · Φ_S(E) = '+format(qin*1e-9/epsilon)+' N·m²/C.')
       };
     },
     coppie(form) {
@@ -166,8 +166,8 @@
           '<rect x="'+(left-8)+'" y="'+top+'" width="9" height="'+height+'" rx="3" class="positive"/>'+
           '<rect x="'+right+'" y="'+top+'" width="9" height="'+height+'" rx="3" class="negative"/>'+
           marks+text(left-26,152,'+')+text(right+17,152,'−')+text(274,top-17,'d = '+format(d)+' mm')+
-          text(38,282,fixed?'Armature isolate · Q fissata al valore iniziale':'Batteria ideale · Vc = 12 V'),
-        result:'C = '+format(capacitance*1e12)+' pF · Q = '+format(q*1e9)+' nC · Vc = '+format(v)+' V · E ≈ '+format(v/(d*1e-3))+' N/C.'
+          text(38,282,fixed?'Armature isolate · q fissata al valore iniziale':'Batteria ideale · V = 12 V'),
+        result:'C = '+format(capacitance*1e12)+' pF · q = '+format(q*1e9)+' nC · V = '+format(v)+' V · E ≈ '+format(v/(d*1e-3))+' N/C.'
       };
     },
     energia(form) {
@@ -180,7 +180,7 @@
           text(32,35,'V (V)')+text(564,278,'Q (μC)')+text(46,267,'0')+
           text(Math.min(x+8,510),Math.max(35,y-10),'('+format(q)+' μC, '+format(v)+' V)','small')+
           text(40,286,'L’area del triangolo è l’energia accumulata.','small'),
-        result:'Q = '+format(q)+' μC · Vc = '+format(v)+' V · U = '+format(u)+' mJ.'
+        result:'Q = '+format(q)+' μC · V = '+format(v)+' V · U = '+format(u)+' mJ.'
       };
     }
   };

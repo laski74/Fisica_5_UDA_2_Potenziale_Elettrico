@@ -2,7 +2,7 @@
 <html lang="it">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Fisica · Campo elettrico e potenziale · Autoverifica</title><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23184939'/%3E%3Cpath d='M23 14v36m18-36v36M6 32h17m18 0h17' stroke='%23daf7e5' stroke-width='5'/%3E%3Cpath d='M9 12h10m-5-5v10m32 0h10' stroke='%23ffc282' stroke-width='3'/%3E%3C/svg%3E"><link rel="stylesheet" href="stile.css"><script>window.MathJax={options:{enableMenu:false}};</script><script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script><script defer src="interazioni.js"></script>
 
-</head>
+<style>@page { margin: 18mm 14mm 15mm; @top-right { content: "N. ______"; font: 10pt Arial; } }</style></head>
 <body class="student study-edition inner-page"><a href="#contenuto" class="skip">Vai al contenuto</a>
 <header class="hero">
 <div class="wrap hero-layout">
@@ -16,7 +16,7 @@
 </header>
 <div class="dock">
 <div class="wrap">
-<nav class="nav" aria-label="Indice dell’UDA"><a href="index.html">La rotta</a><a href="lezione-1.html">L1</a><a href="lezione-2.html">L2</a><a href="lezione-3.html">L3</a><a href="lezione-4.html">L4</a><a href="lezione-5.html">L5</a><a href="lezione-6.html">L6</a><a href="esercizi.html">Esercizi</a><a href="mappa.html">Mappa</a><a href="formule.html">Formule</a><a href="facoltativi.html">Facoltativi</a><a href="autoverifica.html" aria-current="page">Autoverifica</a></nav>
+<nav class="nav" aria-label="Indice dell’UDA"><a href="index.html">La rotta</a><a href="lezione-1.html">L1</a><a href="lezione-2.html">L2</a><a href="lezione-3.html">L3</a><a href="lezione-4.html">L4</a><a href="lezione-5.html">L5</a><a href="lezione-6.html">L6</a><a href="esercizi.html">Esercizi</a><a href="mappa.html">Mappa</a><a href="formule.html">Formule</a><a href="facoltativi.html">Facoltativi</a><a href="flashcard.html">Flashcard</a><a href="allenamento.html">Allenamento</a><a href="autoverifica.html" aria-current="page">Autoverifica</a></nav>
 <div class="tools"><label>Classe <select id="classe"><option>5CLL</option><option>5DSU</option></select></label><button id="dsa" type="button" aria-pressed="false">DSA/BES</button><button type="button" data-details="hint" data-label="aiuti">Apri aiuti</button><button type="button" data-details="solution" data-label="soluzioni">Apri soluzioni</button><button id="dark" type="button" aria-pressed="false">Tema DARK</button><button id="print" type="button">Stampa autoverifica</button><a href="consegne.html">Tutte le consegne</a>
 </div>
 </div>
@@ -25,132 +25,36 @@
 <div class="print-title">Fisica · Campo elettrico e potenziale</div>
 <p class="print-title" data-class-label>5CLL · Liceo linguistico</p>
 <section class="sheet assessment" id="prova">
-<h2>Autoverifica</h2>
-<p class="no-print">Svolgi prima i quesiti senza aprire gli aiuti. Dopo la correzione, marca quali passaggi riesci a motivare e riprendi la lezione corrispondente. In aula svolgi i quesiti 2, 4, 5, 7 e 10. A casa svolgi due fra i rimanenti, secondo l’indicazione ricevuta. I primi nove quesiti allenano gli obiettivi della <a target="_blank" rel="noopener" href="immagini/78.png">p. 78, nn. 1–9</a>. Il decimo torna a campo e Gauss.</p>
-<article class="task">
-<h4>Energia di un sistema</h4>
-<p>Due cariche puntiformi +3,0 μC e −2,0 μC si trovano a 0,30 m. Definisci l’energia potenziale elettrica del sistema, scegli lo zero all’infinito e calcola U. Quanto lavoro esterno serve per separarle lentamente fino a distanza molto grande?</p><label class="screen">Il tuo svolgimento<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
-<details class="hint">
-<summary>Apri un aiuto</summary>
-<p>Usa il prodotto algebrico delle cariche. U finale tende a zero.</p>
-</details>
-<details class="solution">
-<summary>Controlla la soluzione</summary>
-<p>U = kq₁q₂/r ≈ −0,180 J. È il lavoro esterno quasi statico di assemblaggio a partire da distanza infinita. Per separare le cariche W est ≈ 0 − (−0,180) = +0,180 J.</p>
-</details>
-</article>
-<article class="task">
-<h4>Superficie equipotenziale</h4>
-<p>Disegna tre curve di livello vicine, a 20 V, 40 V e 60 V. Aggiungi una freccia per E su una curva dove il campo è non nullo e motiva la sua direzione. Una carica −3,0 nC si sposta fra due punti della curva a 40 V. Determina il lavoro elettrico.</p>
-<div class="print-grid" aria-hidden="true">
-</div><label class="screen">Il tuo svolgimento<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
-<details class="hint">
-<summary>Apri un aiuto</summary>
-<p>Le curve sono analoghe a linee a quota costante.</p>
-</details>
-<details class="solution">
-<summary>Controlla la soluzione</summary>
-<p>E è normale alla curva e orientato verso potenziale minore. Con ΔV = 0, W = −qΔV = 0.</p>
-</details>
-</article>
-<article class="task">
-<h4>Energia del condensatore</h4>
-<p>Un condensatore ideale da 6,0 μF passa da scarico a una tensione di 10 V. Disegna il grafico V–Q, indica le coordinate finali e calcola l’energia immagazzinata. Spiega perché la tensione media è 5,0 V.</p>
-<div class="print-grid" aria-hidden="true">
-</div><label class="screen">Il tuo svolgimento<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
-<details class="hint">
-<summary>Apri un aiuto</summary>
-<p>Q = CV. L’area è un triangolo.</p>
-</details>
-<details class="solution">
-<summary>Controlla la soluzione</summary>
-<p>Punto finale (60 μC, 10 V). La tensione è proporzionale a Q, quindi il suo valore medio lungo la carica è metà del finale. U = ½QV = 300 μJ.</p>
-</details>
-</article>
-<article class="task">
-<h4>Campo in un conduttore</h4>
-<p>Una sfera metallica isolata è in equilibrio elettrostatico e ha potenziale di +120 V rispetto all’infinito. Valuta tre affermazioni e motiva ogni risposta. a) Nel metallo E è nullo. b) Due punti del metallo possono avere potenziali diversi. c) Subito all’esterno, dove E è non nullo, il campo è normale alla superficie.</p><label class="screen">Il tuo svolgimento<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
-<details class="hint">
-<summary>Apri un aiuto</summary>
-<p>Distingui il valore del potenziale dalla sua variazione nello spazio.</p>
-</details>
-<details class="solution">
-<summary>Controlla la soluzione</summary>
-<p>a) Vero. b) Falso: nel metallo il potenziale è costante. c) Vero: un contributo tangenziale muoverebbe cariche libere sulla superficie.</p>
-</details>
-</article>
-<article class="task">
-<h4>Volt e segno</h4>
-<p>Il campo compie lavoro +6,0 × 10⁻⁵ J spostando una carica −2,0 μC da A a B. Calcola V<sub>B</sub> − V<sub>A</sub>. Indica quale punto ha potenziale maggiore.</p><label class="screen">Il tuo svolgimento<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
-<details class="hint">
-<summary>Apri un aiuto</summary>
-<p>Isola ΔV dalla relazione W = −qΔV.</p>
-</details>
-<details class="solution">
-<summary>Controlla la soluzione</summary>
-<p>ΔV = −W/q = +30 V. B ha potenziale maggiore.</p>
-</details>
-</article>
-<article class="task">
-<h4>Energia cinetica di un elettrone</h4>
-<p>Un elettrone parte da fermo in un campo elettrostatico uniforme, senza altre forze, e attraversa una differenza V<sub>B</sub> − V<sub>A</sub> = +40 V. Calcola ΔU e ΔK in eV e indica il verso del moto rispetto a E.</p><label class="screen">Il tuo svolgimento<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
-<details class="hint">
-<summary>Apri un aiuto</summary>
-<p>L’elettrone ha carica −e. ΔK = −ΔU.</p>
-</details>
-<details class="solution">
-<summary>Controlla la soluzione</summary>
-<p>ΔU = −40 eV. ΔK = +40 eV. Partendo da fermo, l’elettrone si muove contro E, verso potenziale maggiore.</p>
-</details>
-</article>
-<article class="task">
-<h4>Capacità geometrica</h4>
-<p>Due piastre quadrate di lato 12 cm distano 1,5 mm nel vuoto. Trascura gli effetti di bordo. Calcola C in pF (ε₀ = 8,85 × 10⁻¹² F/m). Stima la nuova capacità con un dielettrico lineare εᵣ = 2,5 che riempie lo spazio.</p><label class="screen">Il tuo svolgimento<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
-<details class="hint">
-<summary>Apri un aiuto</summary>
-<p>Il lato va convertito prima del quadrato.</p>
-</details>
-<details class="solution">
-<summary>Controlla la soluzione</summary>
-<p>C₀ = ε₀(0,12 m)²/(1,5 × 10⁻³ m) ≈ 85 pF. Con il dielettrico C ≈ 210 pF.</p>
-</details>
-</article>
-<article class="task">
-<h4>Potenziale da più sorgenti</h4>
-<p>Nel vuoto +4,0 nC e −2,0 nC sono agli estremi di un segmento lungo 0,60 m. M è il punto medio. P dista 0,20 m dalla positiva e 0,40 m dalla negativa ed è sul segmento. Trova V(M), V(P) e il lavoro del campo per spostare una carica di prova +3,0 nC da M a P. Usa k = 8,99 × 10⁹ N·m²/C² e V nullo all’infinito.</p><label class="screen">Il tuo svolgimento<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
-<details class="hint">
-<summary>Apri un aiuto</summary>
-<p>Scrivi due somme di contributi, poi usa V iniziale meno finale.</p>
-</details>
-<details class="solution">
-<summary>Controlla la soluzione</summary>
-<p>V(M) ≈ 59,9 V; V(P) ≈ 134,9 V. W = +3,0 × 10⁻⁹ (59,9 − 134,9) J ≈ −2,25 × 10⁻⁷ J.</p>
-</details>
-</article>
-<article class="task">
-<h4>Energia di due cariche in eV</h4>
-<p>Stima l’energia potenziale elettrica di un protone e un elettrone a distanza 1,06 × 10⁻¹⁰ m. Usa la formula delle cariche puntiformi, e = 1,60 × 10⁻¹⁹ C, k = 8,99 × 10⁹ N·m²/C² e 1 eV = 1,60 × 10⁻¹⁹ J. Dai il risultato in joule e in eV.</p><label class="screen">Il tuo svolgimento<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
-<details class="hint">
-<summary>Apri un aiuto</summary>
-<p>U = −ke²/r. Per passare da joule a eV dividi per il valore in joule di 1 eV.</p>
-</details>
-<details class="solution">
-<summary>Controlla la soluzione</summary>
-<p>U ≈ −2,17 × 10⁻¹⁸ J ≈ −13,6 eV. In questo esercizio il calcolo riguarda la sola energia potenziale coulombiana alla distanza assegnata.</p>
-</details>
-</article>
-<article class="task">
-<h4>Campo e flusso</h4>
-<p>Un cubo contiene +4,0 nC e −1,0 nC. Una carica +10 nC si trova all’esterno. Calcola il flusso uscente attraverso il cubo. Puoi calcolare il modulo di E su una faccia con il solo valore del flusso totale? Giustifica.</p><label class="screen">Il tuo svolgimento<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
-<details class="hint">
-<summary>Apri un aiuto</summary>
-<p>Somma solo le cariche interne. Pensa alla simmetria delle sorgenti e della superficie.</p>
-</details>
-<details class="solution">
-<summary>Controlla la soluzione</summary>
-<p>Φ ≈ +3,39 × 10² N·m²/C. Un singolo flusso totale non determina la distribuzione di E o il suo modulo sulla faccia.</p>
-</details>
-</article>
+<h2>Autoverifica · Cutnell, p. 78</h2>
+<p>Tempo indicativo 55 minuti. Motiva le risposte e scrivi i passaggi con le unità di misura.</p>
+<p class="no-print">I nove quesiti sono riformulati dalla <a href="immagini/78.png" target="_blank" rel="noopener">pagina 78 del Cutnell</a>. Svolgili prima di aprire aiuti e soluzioni.</p><article class="task"><h4>1 · Energia potenziale di un sistema</h4><p>Spiega che cosa rappresenta l’energia potenziale elettrica di un sistema di cariche. Indica come la calcoli per più cariche puntiformi con zero a separazione infinita.</p>
+<label class="screen">Il tuo svolgimento<textarea rows="3"></textarea></label>
+<span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
+<details class="hint"><summary>Aiuto 1</summary><p>Pensa al lavoro esterno per assemblare il sistema.</p></details><details class="solution"><summary>Controlla lo svolgimento</summary><p>U è il lavoro esterno di assemblaggio quasi statico a partire da cariche infinitamente separate. Si somma kqᵢqⱼ/rᵢⱼ una volta per ogni coppia.</p></details></article><article class="task"><h4>2 · Superficie equipotenziale</h4><p>Definisci una superficie equipotenziale. Che lavoro compie la forza elettrica per spostare una carica tra due punti della superficie? Qual è la direzione di E dove E è diverso da zero?</p>
+<label class="screen">Il tuo svolgimento<textarea rows="3"></textarea></label>
+<span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
+<details class="hint"><summary>Aiuto 1</summary><p>Usa il valore di ΔV fra due punti della stessa superficie.</p></details><details class="solution"><summary>Controlla lo svolgimento</summary><p>V è costante, quindi ΔV = 0 e L<sub>AB</sub> = −q₀ΔV = 0. Il campo non ha componente tangenziale ed è normale alla superficie, verso V minore.</p></details></article><article class="task"><h4>3 · Energia nel condensatore</h4><p>Spiega come si accumula energia in un condensatore ideale inizialmente scarico. Collega l’energia al grafico della tensione in funzione della carica.</p>
+<label class="screen">Il tuo svolgimento<textarea rows="3"></textarea></label>
+<span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
+<details class="hint"><summary>Aiuto 1</summary><p>Disegna V sull’asse verticale e Q su quello orizzontale.</p></details><details class="solution"><summary>Controlla lo svolgimento</summary><p>Il generatore separa le cariche sulle armature. La tensione cresce da 0 a Q/C. L’area del triangolo sotto V(Q) è U = ½QV, energia immagazzinata nel campo elettrico.</p></details></article><article class="task"><h4>4 · Conduttore in equilibrio</h4><p>Una sfera metallica isolata in equilibrio elettrostatico ha potenziale costante e non nullo nel metallo. Quale affermazione è falsa? Motiva.</p><ol type="A"><li>Il lavoro elettrico per spostare una carica fra punti interni è nullo.</li><li>Il campo all’interno è costante e diverso da zero.</li><li>Immediatamente fuori dalla superficie il campo, se non nullo, è normale.</li><li>L’energia potenziale di una carica di prova fissa all’interno resta costante.</li></ol><p></p>
+<label class="screen">Il tuo svolgimento<textarea rows="3"></textarea></label>
+<span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
+<details class="hint"><summary>Aiuto 1</summary><p>Distingui il valore di V dalla sua variazione nello spazio.</p></details><details class="solution"><summary>Controlla lo svolgimento</summary><p>B. Un potenziale costante ha variazione nulla e all’interno del conduttore in equilibrio E = 0. Una componente tangenziale alla superficie muoverebbe le cariche libere.</p></details></article><article class="task"><h4>5 · Differenza di potenziale</h4><p>Un agente esterno compie un lavoro di +125 J per trasferire lentamente una carica di prova q₀ = +0,35 C da A a B. Quanto vale V<sub>B</sub> − V<sub>A</sub>? Scegli fra 0 V, 44 V, 125 V e 360 V.</p>
+<label class="screen">Il tuo svolgimento<textarea rows="3"></textarea></label>
+<span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
+<details class="hint"><summary>Aiuto 1</summary><p>Per un trasferimento lento, ΔK è trascurabile.</p></details><details class="solution"><summary>Controlla lo svolgimento</summary><p>360 V circa. Nel trasferimento quasi statico il lavoro esterno è ΔU. ΔV = ΔU/q₀ = +125/0,35 V ≈ +3,6 × 10² V.</p></details></article><article class="task"><h4>6 · Moto di un elettrone</h4><p>Un elettrone parte da fermo e agisce su di esso solo un campo elettrostatico uniforme. In quale verso inizia a muoversi? Scegli e motiva.</p><ol type="A"><li>Verso potenziali maggiori.</li><li>Verso potenziali minori.</li><li>Sempre da potenziale nullo a potenziale non nullo.</li><li>Sempre da potenziale minore a potenziale nullo.</li></ol><p></p>
+<label class="screen">Il tuo svolgimento<textarea rows="3"></textarea></label>
+<span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
+<details class="hint"><summary>Aiuto 1</summary><p>Confronta il verso di F = qE con quello di E.</p></details><details class="solution"><summary>Controlla lo svolgimento</summary><p>A. Poiché q = −e, la forza è opposta al campo. In partenza anche moto e accelerazione sono opposti a E, che punta verso V minore. Con velocità iniziale arbitraria, questa conclusione riguarda la forza e l’accelerazione, non necessariamente la velocità.</p></details></article><article class="task"><h4>7 · Capacità delle armature</h4><p>Due piastre quadrate affacciate hanno lato 10 cm e sono separate da 2 mm di vuoto. Trascurando gli effetti di bordo, trova la capacità. Usa ε₀ = 8,85 × 10⁻¹² F/m e scegli fra 4,4 × 10⁻¹¹ J, 4,4 × 10⁻¹¹ V, 4,5 × 10¹⁰ F e 4,4 × 10⁻¹¹ F.</p>
+<label class="screen">Il tuo svolgimento<textarea rows="3"></textarea></label>
+<span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
+<details class="hint"><summary>Aiuto 1</summary><p>Converti lato e distanza in metri prima di calcolare l’area.</p></details><details class="solution"><summary>Controlla lo svolgimento</summary><p>C = ε₀A/d = (8,85 × 10⁻¹²)(0,10)²/(2 × 10⁻³) F ≈ 4,4 × 10⁻¹¹ F. La capacità si misura in farad.</p></details></article><article class="task"><h4>8 · Potenziale ai vertici e lavoro</h4><p>In un quadrato di lato 0,15 m poni q₁ = +2,0 μC in alto a destra e q₂ = −6,0 μC in basso a sinistra. A è il vertice in alto a sinistra, B quello in basso a destra e C il centro. Con V = 0 all’infinito calcola V<sub>A</sub> e V<sub>B</sub>, poi il lavoro elettrico nel trasferire q₃ = −2,0 μC da A a C. Usa k = 8,99 × 10⁹ N·m²/C².</p>
+<label class="screen">Il tuo svolgimento<textarea rows="3"></textarea></label>
+<span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
+<details class="hint"><summary>Aiuto 1</summary><p>Il centro dista metà diagonale da ciascuna sorgente.</p></details><details class="solution"><summary>Controlla lo svolgimento</summary><p>A e B distano 0,15 m da entrambe le sorgenti. V<sub>A</sub> = V<sub>B</sub> = k(q₁ + q₂)/0,15 ≈ −2,40 × 10⁵ V. Al centro la distanza è 0,15/√2 m e V<sub>C</sub> ≈ −3,39 × 10⁵ V. L = q₃(V<sub>A</sub> − V<sub>C</sub>) ≈ −2,0 × 10⁻¹ J.</p></details></article><article class="task"><h4>9 · Energia nell’atomo di idrogeno</h4><p>Stima in eV l’energia potenziale elettrica della coppia protone-elettrone a distanza 5,3 × 10⁻¹¹ m. Usa k = 8,99 × 10⁹ N·m²/C², e = 1,60 × 10⁻¹⁹ C e 1 eV = 1,60 × 10⁻¹⁹ J.</p>
+<label class="screen">Il tuo svolgimento<textarea rows="3"></textarea></label>
+<span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
+<details class="hint"><summary>Aiuto 1</summary><p>Dividi il risultato in joule per i joule che corrispondono a 1 eV.</p></details><details class="solution"><summary>Controlla lo svolgimento</summary><p>Il prodotto delle cariche è −e². U = −ke²/r ≈ −4,34 × 10⁻¹⁸ J ≈ −27 eV. Il risultato riguarda l’energia potenziale coulombiana alla distanza assegnata.</p></details></article>
 </section>
 </main>
 </body>

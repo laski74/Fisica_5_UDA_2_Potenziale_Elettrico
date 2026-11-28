@@ -154,3 +154,23 @@ for (const [index, field] of [...document.querySelectorAll('.study-edition.inner
     // Alcuni browser limitano la memoria locale per i file aperti direttamente.
   }
 }
+
+const imageLinks = document.querySelectorAll('a[href^="immagini/"][href$=".png"]');
+if (imageLinks.length) {
+  const preview = document.createElement('dialog');
+  preview.className = 'anteprima-libro';
+  preview.setAttribute('aria-labelledby','titolo-anteprima');
+  preview.innerHTML = '<div><strong id="titolo-anteprima">Pagina del manuale</strong><form method="dialog"><button aria-label="Chiudi anteprima" autofocus>×</button></form></div><img alt="">';
+  body.append(preview);
+  const picture = preview.querySelector('img');
+  let opener;
+  imageLinks.forEach(link => link.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    opener = link;
+    picture.src = link.href;
+    picture.alt = 'Pagina del manuale · ' + link.textContent.trim();
+    preview.showModal();
+  }));
+  preview.addEventListener('close', () => opener?.focus({preventScroll:true}));
+}

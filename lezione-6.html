@@ -2,7 +2,7 @@
 <html lang="it">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Fisica · Campo elettrico e potenziale · L6 · Dove finisce l’energia?</title><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23184939'/%3E%3Cpath d='M23 14v36m18-36v36M6 32h17m18 0h17' stroke='%23daf7e5' stroke-width='5'/%3E%3Cpath d='M9 12h10m-5-5v10m32 0h10' stroke='%23ffc282' stroke-width='3'/%3E%3C/svg%3E"><link rel="stylesheet" href="stile.css"><script>window.MathJax={options:{enableMenu:false}};</script><script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script><script defer src="interazioni.js"></script><script defer src="simulazioni.js"></script>
 
-</head>
+<link rel="stylesheet" href="fumetti/fumetti.css"><script defer src="fumetti/fumetti.js"></script></head>
 <body class="student study-edition inner-page"><a href="#contenuto" class="skip">Vai al contenuto</a>
 <header class="hero">
 <div class="wrap hero-layout">
@@ -16,7 +16,7 @@
 </header>
 <div class="dock">
 <div class="wrap">
-<nav class="nav" aria-label="Indice dell’UDA"><a href="index.html">La rotta</a><a href="lezione-1.html">L1</a><a href="lezione-2.html">L2</a><a href="lezione-3.html">L3</a><a href="lezione-4.html">L4</a><a href="lezione-5.html">L5</a><a href="lezione-6.html" aria-current="page">L6</a><a href="esercizi.html">Esercizi</a><a href="mappa.html">Mappa</a><a href="formule.html">Formule</a><a href="facoltativi.html">Facoltativi</a><a href="autoverifica.html">Autoverifica</a></nav>
+<nav class="nav" aria-label="Indice dell’UDA"><a href="index.html">La rotta</a><a href="lezione-1.html">L1</a><a href="lezione-2.html">L2</a><a href="lezione-3.html">L3</a><a href="lezione-4.html">L4</a><a href="lezione-5.html">L5</a><a href="lezione-6.html" aria-current="page">L6</a><a href="esercizi.html">Esercizi</a><a href="mappa.html">Mappa</a><a href="formule.html">Formule</a><a href="facoltativi.html">Facoltativi</a><a href="flashcard.html">Flashcard</a><a href="allenamento.html">Allenamento</a><a href="autoverifica.html">Autoverifica</a></nav>
 <div class="tools"><label>Classe <select id="classe"><option>5CLL</option><option>5DSU</option></select></label><button id="dsa" type="button" aria-pressed="false">DSA/BES</button><button type="button" data-details="hint" data-label="aiuti">Apri aiuti</button><button type="button" data-details="solution" data-label="soluzioni">Apri soluzioni</button><button id="dark" type="button" aria-pressed="false">Tema DARK</button><button id="print" type="button">Stampa la lezione</button><a href="consegne.html">Tutte le consegne</a>
 </div>
 </div>
@@ -29,31 +29,42 @@
 <h2>Dove finisce l’energia?</h2>
 <p class="goal">Energia del condensatore, sintesi e autoverifica · Calcolare l’energia immagazzinata e scegliere la relazione più adatta in problemi misti.</p></header>
 <div class="screen">
-<h3 id="teoria-6">Formalizziamo</h3>
+<p class="recall"><strong>Domande e correzione · 8′</strong> Correggi il calcolo di C e Q. Indica quale grandezza è fissata dal generatore.</p><h3 id="teoria-6">Definizioni da scrivere</h3><dl class="dettato"><dt>Energia immagazzinata</dt><dd>L’energia di un condensatore ideale lineare è U = ½QV = ½CV² = Q²/(2C), con V = V<sub>+</sub> − V<sub>−</sub> e Q pari alla carica trasferita partendo dal condensatore scarico. La prima relazione si legge «metà del prodotto tra la carica di un’armatura in modulo e la tensione».</dd><dt>Origine del fattore ½</dt><dd>A capacità costante, la tensione cresce linearmente con la carica. L’energia accumulata a partire da zero è l’area del triangolo sotto il grafico della tensione in funzione della carica.</dd></dl><div class="example">
+<h3>Esempio svolto</h3>
+<p>Un condensatore da 20 μF viene caricato a 12 V. Calcola Q ed energia.</p>
+<ol>
+<li>Q = CV = 240 μC.</li>
+<li>U = ½(20 × 10⁻⁶ F)(12 V)² = 1,44 × 10⁻³ J.</li>
+<li>A capacità invariata, con 24 V la carica raddoppia e U quadruplica.</li>
+</ol>
+</div></div><h3 id="guidato-6">Esercizio guidato</h3><article class="task"><h4>Primo tentativo</h4><p>Un condensatore ideale da 4,0 μF è caricato a 10 V. Trova Q e U, poi prevedi U se la tensione raddoppia a C costante.</p>
+<label class="screen">Il tuo svolgimento<textarea rows="3"></textarea></label>
+<span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
+<details class="hint"><summary>Aiuto 1</summary><p>Trova Q con la relazione capacità-tensione.</p></details><details class="hint"><summary>Aiuto 2</summary><p>Usa U = ½CV² e confronta i quadrati delle tensioni.</p></details><details class="solution"><summary>Controlla lo svolgimento</summary><p>Q = 40 μC e U = 200 μJ. A 20 V, U quadruplica e vale 800 μJ.</p></details></article><div data-fumetto="energia"></div><div class="screen"><h3>Teoria e figure del manuale</h3>
 <p class="book lesson-theory"><b>Teoria nel Cutnell</b><span class="theory-main">Cap. 18, pp. 57–58 · Energia immagazzinata e applicazione al flash.</span><span class="theory-aside">A p. 57 inizia dal paragrafo sull’energia. L’autoverifica del libro è a p. 78.</span>
 </p>
 <div class="theory-expanded">
-<p class="book theory-refs">p. 57 · Inizio della teoria sull’energia · <a target="_blank" rel="noopener" href="immagini/58.png">p. 58 · Energia, flash e Millikan</a>
+<p class="book theory-refs"><a target="_blank" rel="noopener" href="immagini/57.png">p. 57 · Lavoro di carica e tensione media</a> · p. 57 · Inizio della teoria sull’energia · <a target="_blank" rel="noopener" href="immagini/58.png">p. 58 · Energia, flash e Millikan</a>
 </p>
 <section class="theory-cycle">
 <h4>Perché compare un mezzo</h4>
-<p>All’inizio della carica, la tensione è zero. Durante il processo cresce con la carica presente sulle piastre. Incrementi uguali di carica richiedono lavori più grandi man mano che il potenziale cresce. Con C costante, il grafico di V in funzione di Q è una retta che parte dall’origine. Il lavoro di carica ideale è l’<mark class="key-term">area del triangolo</mark>: base Q per altezza Vc, diviso due.</p>
-<p>La stessa conclusione si ottiene usando la <mark class="key-term">tensione media</mark> durante il trasferimento della carica, Vc/2. L’energia resta associata al campo elettrico del condensatore. Nel modello in cui tutta l’energia si libera in un breve intervallo, la potenza media vale energia divisa per durata.</p>
+<p>All’inizio della carica, la tensione è zero. Durante il processo cresce con la carica presente sulle piastre. Incrementi uguali di carica richiedono lavori più grandi man mano che il potenziale cresce. Con C costante, il grafico di V in funzione di Q è una retta che parte dall’origine. Il lavoro di carica ideale è l’<mark class="key-term">area del triangolo</mark>: base Q per altezza V, diviso due.</p>
+<p>La stessa conclusione si ottiene usando la <mark class="key-term">tensione media</mark> durante il trasferimento della carica, V̄ = V/2. Il lavoro ideale di carica è L = QV̄. L’energia resta associata al campo elettrico del condensatore. Nel modello in cui tutta l’energia si libera in un breve intervallo, la potenza media vale energia divisa per durata.</p>
 <div class="equation-grid">
-<div class="equation-tile"><math display="block"><msub><mi>U</mi><mtext>cap</mtext></msub><mo>=</mo><mfrac><mrow><mi>Q</mi><msub><mi>V</mi><mi>c</mi></msub></mrow><mn>2</mn></mfrac></math>
+<div class="equation-tile"><math display="block"><mi>U</mi><mo>=</mo><mfrac><mrow><mi>Q</mi><mi>V</mi></mrow><mn>2</mn></mfrac></math>
 <p>Area sotto il grafico V–Q, se la capacità è costante.</p>
 </div>
 </div>
 </section>
 <section class="theory-cycle">
 <h4>Tre forme, un solo bilancio</h4>
-<p>Parti da U = QVc/2. Sostituendo Q = CVc trovi la forma con tensione e capacità. Sostituendo Vc = Q/C trovi la forma con carica e capacità. Stai descrivendo lo stesso stato del condensatore in tre modi.</p>
+<p>Parti da U = QV/2. Sostituendo Q = CV trovi la forma con tensione e capacità. Sostituendo V = Q/C trovi la forma con carica e capacità. Stai descrivendo lo stesso stato del condensatore in tre modi.</p>
 <p>Se cambi geometria a <strong>tensione fissa</strong>, U è direttamente proporzionale a C. A <strong>carica fissa</strong>, U è <mark class="key-term">inversamente proporzionale a C</mark>. Il bilancio completo può comprendere lavoro meccanico e scambio di energia con la batteria oltre alla variazione dell’energia immagazzinata.</p>
 <div class="equation-grid">
-<div class="equation-tile"><math display="block"><msub><mi>U</mi><mtext>cap</mtext></msub><mo>=</mo><mfrac><mrow><mi>C</mi><msup><msub><mi>V</mi><mi>c</mi></msub><mn>2</mn></msup></mrow><mn>2</mn></mfrac></math>
-<p>Scegli questa forma se conosci C e la tensione. Utile anche se la batteria fissa Vc.</p>
+<div class="equation-tile"><math display="block"><mi>U</mi><mo>=</mo><mfrac><mrow><mi>C</mi><msup><mi>V</mi><mn>2</mn></msup></mrow><mn>2</mn></mfrac></math>
+<p>Scegli questa forma se conosci C e la tensione. Utile anche se la batteria fissa V.</p>
 </div>
-<div class="equation-tile"><math display="block"><msub><mi>U</mi><mtext>cap</mtext></msub><mo>=</mo><mfrac><msup><mi>Q</mi><mn>2</mn></msup><mrow><mn>2</mn><mi>C</mi></mrow></mfrac></math>
+<div class="equation-tile"><math display="block"><mi>U</mi><mo>=</mo><mfrac><msup><mi>Q</mi><mn>2</mn></msup><mrow><mn>2</mn><mi>C</mi></mrow></mfrac></math>
 <p>Scegli questa forma se conosci Q oppure se le armature sono isolate dopo il distacco.</p>
 </div>
 </div>
@@ -67,32 +78,13 @@
 <p>Nel flash la batteria carica il condensatore e il lampo libera energia in pochissimo tempo. Nell’esperimento di Millikan le piastre servono invece a creare un campo controllato: lo sperimentatore confronta gli effetti elettrici e il peso di goccioline cariche. In un modello semplificato, quando la goccia è ferma, forza elettrica e peso si bilanciano. Il confronto fra misure diverse rende visibile la quantizzazione.</p>
 <p class="source"><a target="_blank" rel="noopener" href="immagini/58.png">Schema dell’apparato, p. 58</a> · <a href="https://www.nobelprize.org/prizes/physics/1923/millikan/lecture/">Conferenza Nobel di Millikan</a>
 </p></aside>
-<div class="example">
-<h3>Esempio svolto</h3>
-<p>Un condensatore da 20 μF viene caricato a 12 V. Calcola Q ed energia.</p>
-<ol>
-<li>Q = CVc = 240 μC.</li>
-<li>U = ½(20 × 10⁻⁶ F)(12 V)² = 1,44 × 10⁻³ J.</li>
-<li>A capacità invariata, con 24 V la carica raddoppia e U quadruplica.</li>
-</ol>
-</div>
-<div class="question">
-<h3>Prima di usare il modello</h3>
-<p>Per trasferire l’ultima porzione di carica a un condensatore serve lo stesso lavoro per coulomb che per trasferire la prima?</p><label class="screen">Disegna a mano il grafico fra carica accumulata e differenza di potenziale. Prevedi se l’energia corrisponde al rettangolo QV o a metà.<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
-</div>
-<h3>Metti alla prova le idee</h3>
-<div class="lab screen" data-lab="energia">
-<h4>La riserva di energia</h4>
-<p>Modifica C e la tensione finale. Osserva il triangolo sotto la retta V(Q). Raddoppia la tensione a C fissa. Poi trova due configurazioni con la stessa Q e confronta l’energia.</p>
-<form><label>Capacità C (μF) <input name="c" type="range" min="5" max="50" step="5" value="20"> <span class="range-value" aria-hidden="true">20</span></label><label>Tensione Vc (V) <input name="v" type="range" min="2" max="30" step="2" value="12"> <span class="range-value" aria-hidden="true">12</span></label><button type="reset">Ripristina valori</button>
-</form><svg viewBox="0 0 660 300" role="img" aria-label="Grafico tensione–carica con triangolo dell’energia"></svg><output aria-live="polite"></output><noscript>Per interagire con il modello abilita JavaScript.</noscript>
-</div>
+
 </div>
 <section class="book-bank" id="libro-6">
 <div class="section-heading">
 <div>
 <p class="kicker">Cutnell · Zanichelli</p>
-<h3>Esercizi del libro</h3>
+<h3>Autonomia in classe e compiti sul libro</h3>
 </div>
 </div>
 <p class="screen">Apri la pagina indicata per leggere dati e figure. Quelli segnati Aula e Casa fanno parte della rotta. Gli altri servono per recuperare o allenarti.</p>
@@ -166,18 +158,18 @@
 </details>
 <details class="solution">
 <summary>Verifica lo svolgimento</summary>
-<p>A = 0,25 m², C iniziale ≈ 5,53 × 10⁻¹⁰ F. U iniziale ≈ 2,5 × 10⁻⁵ J. A Q fissa, U è proporzionale a d. U finale = (10/4)U iniziale. W est = ΔU ≈ +3,7 × 10⁻⁵ J (circa 3,8 × 10⁻⁵ J arrotondando come nel testo).</p>
+<p>A = 0,25 m², C iniziale ≈ 5,53 × 10⁻¹⁰ F. U iniziale ≈ 2,5 × 10⁻⁵ J. A Q fissa, U è proporzionale a d. U finale = (10/4)U iniziale. L<sub>est</sub> = ΔU ≈ +3,7 × 10⁻⁵ J (circa 3,8 × 10⁻⁵ J arrotondando come nel testo).</p>
 </details>
 </article>
 </div>
 </section>
-<h3>Allenamento senza manuale</h3>
+<h3>Alternativa senza manuale</h3>
 <article class="task">
 <h4>F1 · In classe</h4>
 <p>Un condensatore da 10 μF è caricato a 20 V. Calcola l’energia. Poi viene isolato e la capacità diventa 20 μF. Calcola la nuova energia.</p><label class="screen">Il tuo svolgimento<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
 <details class="hint">
 <summary>Aiuto 1 · Da dove partire</summary>
-<p>All’inizio conosci C e Vc. Dopo il distacco hai la stessa Q.</p>
+<p>All’inizio conosci C e V. Dopo il distacco hai la stessa Q.</p>
 </details>
 <details class="hint">
 <summary>Aiuto 2 · Passaggio successivo</summary>
@@ -209,11 +201,11 @@
 <p>Un condensatore è scollegato con U = 8,0 mJ. Un dielettrico ideale raddoppia C. Qual è la nuova energia? Ripeti il confronto immaginando invece che resti collegato alla batteria fin dall’inizio.</p><label class="screen">Il tuo svolgimento<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
 <details class="hint">
 <summary>Aiuto 1 · Da dove partire</summary>
-<p>Individua Q costante e Vc costante nei due casi.</p>
+<p>Individua Q costante e V costante nei due casi.</p>
 </details>
 <details class="hint">
 <summary>Aiuto 2 · Passaggio successivo</summary>
-<p>A Q fissata U è inversamente proporzionale a C. A Vc fissata è direttamente proporzionale.</p>
+<p>A Q fissata U è inversamente proporzionale a C. A V fissata è direttamente proporzionale.</p>
 </details>
 <details class="solution">
 <summary>Controlla la soluzione</summary>
@@ -222,10 +214,10 @@
 </article>
 <article class="task">
 <h4>Recupero</h4>
-<p>Nel grafico V–Q segna origine e punto finale (Q, Vc). Quali lunghezze danno base e altezza del triangolo?</p><label class="screen">La tua risposta<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
+<p>Nel grafico V–Q segna origine e punto finale (Q, V). Quali lunghezze danno base e altezza del triangolo?</p><label class="screen">La tua risposta<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
 <details class="solution">
 <summary>Controlla il ragionamento</summary>
-<p>Q e Vc. Il prodotto ha unità C·V = J.</p>
+<p>Q e V. Il prodotto ha unità C·V = J.</p>
 </details>
 </article>
 <article class="task">
@@ -233,10 +225,21 @@
 <p>Da dove viene il fattore ½ nell’energia? Indica il motivo con una frase o con un grafico.</p><label class="screen">In una o due frasi<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
 <details class="solution">
 <summary>Controlla la risposta</summary>
-<p>La tensione cresce linearmente tra zero e Vc. L’area sotto la retta è un triangolo di area QVc/2.</p>
+<p>La tensione cresce linearmente tra zero e V. L’area sotto la retta è un triangolo di area QV/2.</p>
 </details>
 </article>
-</section><nav class="page-sequence" aria-label="Progressione delle lezioni"><a class="pill-link" href="lezione-5.html">← Lezione 5</a><a class="pill-link" href="autoverifica.html">Vai all’autoverifica →</a></nav>
+<details class="screen laboratorio"><summary>Laboratorio facoltativo · fai una previsione e provala</summary><div class="question">
+<h3>Prima di usare il modello</h3>
+<p>Per trasferire l’ultima porzione di carica a un condensatore serve lo stesso lavoro per coulomb che per trasferire la prima?</p><label class="screen">Disegna a mano il grafico fra carica accumulata e differenza di potenziale. Prevedi se l’energia corrisponde al rettangolo QV o a metà.<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
+</div>
+<h3>Metti alla prova le idee</h3>
+<div class="lab screen" data-lab="energia">
+<h4>La riserva di energia</h4>
+<p>Modifica C e la tensione finale. Osserva il triangolo sotto la retta V(Q). Raddoppia la tensione a C fissa. Poi trova due configurazioni con la stessa Q e confronta l’energia.</p>
+<form><label>Capacità C (μF) <input name="c" type="range" min="5" max="50" step="5" value="20"> <span class="range-value" aria-hidden="true">20</span></label><label>Tensione V (V) <input name="v" type="range" min="2" max="30" step="2" value="12"> <span class="range-value" aria-hidden="true">12</span></label><button type="reset">Ripristina valori</button>
+</form><svg viewBox="0 0 660 300" role="img" aria-label="Grafico tensione–carica con triangolo dell’energia"></svg><output aria-live="polite"></output><noscript>Per interagire con il modello abilita JavaScript.</noscript>
+</div>
+</details></section><nav class="page-sequence" aria-label="Progressione delle lezioni"><a class="pill-link" href="lezione-5.html">← Lezione 5</a><a class="pill-link" href="autoverifica.html">Vai all’autoverifica →</a></nav>
 </main>
 </body>
 </html>

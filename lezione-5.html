@@ -2,7 +2,7 @@
 <html lang="it">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Fisica · Campo elettrico e potenziale · L5 · Come si fa spazio alla carica?</title><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23184939'/%3E%3Cpath d='M23 14v36m18-36v36M6 32h17m18 0h17' stroke='%23daf7e5' stroke-width='5'/%3E%3Cpath d='M9 12h10m-5-5v10m32 0h10' stroke='%23ffc282' stroke-width='3'/%3E%3C/svg%3E"><link rel="stylesheet" href="stile.css"><script>window.MathJax={options:{enableMenu:false}};</script><script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script><script defer src="interazioni.js"></script><script defer src="simulazioni.js"></script>
 
-</head>
+<link rel="stylesheet" href="fumetti/fumetti.css"><script defer src="fumetti/fumetti.js"></script></head>
 <body class="student study-edition inner-page"><a href="#contenuto" class="skip">Vai al contenuto</a>
 <header class="hero">
 <div class="wrap hero-layout">
@@ -16,7 +16,7 @@
 </header>
 <div class="dock">
 <div class="wrap">
-<nav class="nav" aria-label="Indice dell’UDA"><a href="index.html">La rotta</a><a href="lezione-1.html">L1</a><a href="lezione-2.html">L2</a><a href="lezione-3.html">L3</a><a href="lezione-4.html">L4</a><a href="lezione-5.html" aria-current="page">L5</a><a href="lezione-6.html">L6</a><a href="esercizi.html">Esercizi</a><a href="mappa.html">Mappa</a><a href="formule.html">Formule</a><a href="facoltativi.html">Facoltativi</a><a href="autoverifica.html">Autoverifica</a></nav>
+<nav class="nav" aria-label="Indice dell’UDA"><a href="index.html">La rotta</a><a href="lezione-1.html">L1</a><a href="lezione-2.html">L2</a><a href="lezione-3.html">L3</a><a href="lezione-4.html">L4</a><a href="lezione-5.html" aria-current="page">L5</a><a href="lezione-6.html">L6</a><a href="esercizi.html">Esercizi</a><a href="mappa.html">Mappa</a><a href="formule.html">Formule</a><a href="facoltativi.html">Facoltativi</a><a href="flashcard.html">Flashcard</a><a href="allenamento.html">Allenamento</a><a href="autoverifica.html">Autoverifica</a></nav>
 <div class="tools"><label>Classe <select id="classe"><option>5CLL</option><option>5DSU</option></select></label><button id="dsa" type="button" aria-pressed="false">DSA/BES</button><button type="button" data-details="hint" data-label="aiuti">Apri aiuti</button><button type="button" data-details="solution" data-label="soluzioni">Apri soluzioni</button><button id="dark" type="button" aria-pressed="false">Tema DARK</button><button id="print" type="button">Stampa la lezione</button><a href="consegne.html">Tutte le consegne</a>
 </div>
 </div>
@@ -29,71 +29,62 @@
 <h2>Come si fa spazio alla carica?</h2>
 <p class="goal">Capacità, armature e dielettrico · Calcolare capacità e carica e identificare quale grandezza rimane fissata.</p></header>
 <div class="screen">
-<h3 id="teoria-5">Formalizziamo</h3>
+<p class="recall"><strong>Domande e correzione · 8′</strong> Correggi il calcolo di ΔV. Se scambi A e B, che cosa succede al lavoro?</p><h3 id="teoria-5">Definizioni da scrivere</h3><dl class="dettato"><dt>Condensatore e capacità</dt><dd>Un condensatore è formato da due conduttori separati da un isolante o dal vuoto. In un condensatore ideale carico, le armature hanno cariche +q e −q. La relazione q = CV si legge «carica di un’armatura in modulo uguale alla capacità per la tensione». Qui V = V<sub>+</sub> − V<sub>−</sub>. La capacità C si misura in farad.</dd><dt>Condensatore piano</dt><dd>Per due piastre piane parallele nel vuoto, trascurando gli effetti di bordo, C = ε₀A/d, «permittività del vuoto per area di una piastra divisa per distanza fra le piastre». Un dielettrico lineare che riempie tutto lo spazio moltiplica C per la sua permittività relativa εᵣ. Fra le piastre, il modulo del campo uniforme è E = V/d.</dd></dl><div class="example">
+<h3>Esempio svolto</h3>
+<p>Piastre di area 0,020 m², distanza 1,0 mm, nel vuoto. Si applicano 12 V. Calcola C, q ed E.</p>
+<ol>
+<li>Converti d = 1,0 × 10⁻³ m. C ≈ 1,77 × 10⁻¹⁰ F = 177 pF.</li>
+<li>q = CV ≈ 2,12 nC.</li>
+<li>E ≈ 1,2 × 10⁴ N/C. Un dielettrico con εᵣ = 3 triplica C.</li>
+</ol>
+</div></div><h3 id="guidato-5">Esercizio guidato</h3><article class="task"><h4>Primo tentativo</h4><p>Un condensatore da 6,0 μF resta collegato a 12 V. Un dielettrico raddoppia la capacità. Calcola q prima e dopo.</p>
+<label class="screen">Il tuo svolgimento<textarea rows="3"></textarea></label>
+<span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
+<details class="hint"><summary>Aiuto 1</summary><p>Individua la grandezza imposta dal generatore.</p></details><details class="hint"><summary>Aiuto 2</summary><p>Applica q = CV nei due stati.</p></details><details class="solution"><summary>Controlla lo svolgimento</summary><p>V resta 12 V. q iniziale = 72 μC, q finale = 144 μC.</p></details></article><div data-fumetto="condensatori"></div><div class="screen"><h3>Teoria e figure del manuale</h3>
 <p class="book lesson-theory"><b>Teoria nel Cutnell</b><span class="theory-main">Cap. 18, pp. 54–56 · Capacità, condensatore piano e dielettrico.</span><span class="theory-aside">p. 57, esempio 7 · Applicazione alla tastiera.</span>
 </p>
 <div class="theory-expanded">
-<p class="book theory-refs"><a target="_blank" rel="noopener" href="immagini/54.png">p. 54 · Capacità</a> · p. 56 · Condensatore piano e dielettrico · <a target="_blank" rel="noopener" href="immagini/73.png">p. 73 · Modello della membrana</a>
+<p class="book theory-refs"><a target="_blank" rel="noopener" href="immagini/54.png">p. 54 · Capacità</a> · <a target="_blank" rel="noopener" href="immagini/55.png">p. 55 · Capacità del condensatore e dielettrico</a> · <a target="_blank" rel="noopener" href="immagini/56.png">p. 56 · Condensatore piano e dielettrico</a> · <a target="_blank" rel="noopener" href="immagini/73.png">p. 73 · Modello della membrana</a>
 </p>
 <section class="theory-cycle">
 <h4>Che cos’è la capacità</h4>
-<p>Due conduttori separati da vuoto o da un isolante formano un condensatore. Nel modello con armature a cariche opposte, <strong>Q è il modulo della carica di una sola armatura</strong>. Vc indica il <mark class="key-term">modulo della differenza di potenziale</mark> fra le due armature. La capacità esprime il rapporto carica per volt. Per geometria e mezzo lineare fissati, Q cresce in proporzione alla tensione.</p>
-<p>Attenzione ai prefissi. Un microfarad equivale a 10⁻⁶ F, un nanofarad a 10⁻⁹ F, un picofarad a 10⁻¹² F. Se l’area è data in cm² devi usare 1 cm² = 10⁻⁴ m². Per un singolo conduttore isolato, il libro introduce anche C = Q/V rispetto all’infinito. In un condensatore il riferimento è tra due conduttori.</p>
+<p>Due conduttori separati da vuoto o da un isolante formano un condensatore. Nel modello con armature a cariche opposte, <strong>q è il modulo della carica di una sola armatura</strong>. V indica la <mark class="key-term">differenza di potenziale</mark> V<sub>+</sub> − V<sub>−</sub> fra le due armature. La capacità esprime il rapporto carica per volt. Per geometria e mezzo lineare fissati, q cresce in proporzione alla tensione.</p>
+<p>Attenzione ai prefissi. Un microfarad equivale a 10⁻⁶ F, un nanofarad a 10⁻⁹ F, un picofarad a 10⁻¹² F. Se l’area è data in cm² devi usare 1 cm² = 10⁻⁴ m². Per un singolo conduttore isolato, il libro introduce anche C = q/V rispetto all’infinito. In un condensatore il riferimento è tra due conduttori.</p>
 <div class="equation-grid">
-<div class="equation-tile"><math display="block"><mi>C</mi><mo>=</mo><mfrac><mi>Q</mi><msub><mi>V</mi><mi>c</mi></msub></mfrac></math>
-<p>Capacità in farad. Q è il modulo della carica di una sola armatura e Vc il modulo della tensione.</p>
+<div class="equation-tile"><math display="block"><mi>q</mi><mo>=</mo><mi>C</mi><mi>V</mi></math>
+<p>Capacità in farad. q è il modulo della carica di una sola armatura e V il modulo della tensione.</p>
 </div>
 </div>
 </section>
 <section class="theory-cycle">
 <h4>Perché area, distanza e dielettrico contano</h4>
 <p>Nel modello piano le armature sono vicine rispetto alle loro dimensioni laterali e si trascurano gli <mark class="key-term">effetti dei bordi</mark>. L’area più grande consente più carica a parità di tensione. Una distanza maggiore aumenta la tensione per la stessa carica, quindi riduce C. Un dielettrico lineare che riempie lo spazio si polarizza e aumenta la capacità per un fattore εᵣ rispetto al vuoto.</p>
-<p>Tra le piastre, lontano dai bordi, il campo è pressoché uniforme. Va dalla piastra positiva alla negativa. Per il suo modulo si usa il rapporto fra Vc e distanza.</p>
+<p>Tra le piastre, lontano dai bordi, il campo è pressoché uniforme. Va dalla piastra positiva alla negativa. Per il suo modulo si usa il rapporto fra V e distanza.</p>
 <div class="equation-grid">
 <div class="equation-tile"><math display="block"><mi>C</mi><mo>=</mo><mfrac><mrow><msub><mi>ε</mi><mi>r</mi></msub><msub><mi>ε</mi><mn>0</mn></msub><mi>A</mi></mrow><mi>d</mi></mfrac></math>
 <p>Piastre piane con bordi trascurabili. Il <mark class="key-term">dielettrico lineare</mark> riempie lo spazio. Nel vuoto εᵣ = 1.</p>
 </div>
-<div class="equation-tile"><math display="block"><mi>E</mi><mo>≈</mo><mfrac><msub><mi>V</mi><mi>c</mi></msub><mi>d</mi></mfrac></math>
+<div class="equation-tile"><math display="block"><mi>E</mi><mo>≈</mo><mfrac><mi>V</mi><mi>d</mi></mfrac></math>
 <p>Modulo del campo nella zona centrale di un <mark class="key-term">condensatore piano</mark>. La direzione è perpendicolare alle piastre.</p>
 </div>
 </div>
 </section>
 <section class="theory-cycle">
 <h4>Due esperimenti che partono dallo stesso stato</h4>
-<p>Con la batteria ideale collegata, <strong>Vc resta fissata</strong> e può fluire carica. Con il condensatore scollegato e isolato, <strong>Q resta fissata</strong> e la tensione può cambiare. Se C raddoppia, nel primo caso <mark class="key-term">raddoppia Q</mark>. Nel secondo caso Vc si dimezza. Verifica i due esiti nello stesso modello interattivo.</p>
+<p>Con la batteria ideale collegata, <strong>V resta fissata</strong> e può fluire carica. Con il condensatore scollegato e isolato, <strong>q resta fissata</strong> e la tensione può cambiare. Se C raddoppia, nel primo caso <mark class="key-term">raddoppia q</mark>. Nel secondo caso V si dimezza. Verifica i due esiti nello stesso modello interattivo.</p>
 </section>
 </div><aside class="story">
 <h4>Una bottiglia che accumula carica</h4>
 <p>Nel Settecento la bottiglia di Leida permise di accumulare carica sulle superfici conduttrici separate dal vetro. Oggi riconosciamo lo stesso schema nel condensatore. Anche il libro usa il modello per un tasto: il movimento cambia la distanza tra le armature e con essa la capacità. Un circuito può rilevare proprio quella variazione.</p>
 <p class="source"><a href="https://www.si.edu/object/leyden-jar%3Anmah_2034571">Smithsonian Institution, bottiglia di Leida</a>
 </p></aside>
-<div class="example">
-<h3>Esempio svolto</h3>
-<p>Piastre di area 0,020 m², distanza 1,0 mm, nel vuoto. Si applicano 12 V. Calcola C, Q ed E.</p>
-<ol>
-<li>Converti d = 1,0 × 10⁻³ m. C ≈ 1,77 × 10⁻¹⁰ F = 177 pF.</li>
-<li>Q = CV ≈ 2,12 nC.</li>
-<li>E ≈ 1,2 × 10⁴ N/C. Un dielettrico con εᵣ = 3 triplica C.</li>
-</ol>
-</div>
-<div class="question">
-<h3>Prima di usare il modello</h3>
-<p>Un condensatore contiene due armature separate da un isolante. Raddoppiare la distanza fa raddoppiare o dimezzare la capacità? Che cosa cambia se è ancora collegato alla batteria?</p><label class="screen">Completa due righe prima di usare il modello: «collegato, resta costante…» e «isolato dopo il distacco, resta costante…».<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
-</div>
-<h3>Metti alla prova le idee</h3>
-<div class="lab screen" data-lab="capacita">
-<h4>Il condominio delle armature</h4>
-<p>Parti dai valori iniziali. Raddoppia d con la batteria collegata e poi ripeti passando a condensatore isolato prima di cambiare d. Confronta C, Q, V, E. Ripeti inserendo il dielettrico.</p>
-<form><label>Vincolo <select name="modo"><option value="batteria">Batteria collegata</option><option value="isolato">Isolato dopo il distacco</option></select></label><label>Area A (cm²) <input name="a" type="range" min="50" max="250" step="25" value="100"> <span class="range-value" aria-hidden="true">100</span></label><label>Distanza d (mm) <input name="d" type="range" min="0.5" max="3.5" step="0.25" value="1"> <span class="range-value" aria-hidden="true">1</span></label><label>Dielettrico <select name="er"><option value="1">Vuoto (εᵣ = 1)</option><option value="2">εᵣ = 2</option><option value="4">εᵣ = 4</option></select></label><button type="reset">Ripristina valori</button>
-</form><svg viewBox="0 0 660 300" role="img" aria-label="Condensatore piano e armature"></svg><output aria-live="polite"></output>
-<p class="book">Stato iniziale di riferimento per l’isolamento: A = 100 cm², d = 1 mm, vuoto, Vc = 12 V. La distanza nel disegno è indicativa.</p><noscript>Per interagire con il modello abilita JavaScript.</noscript>
-</div>
+
 </div>
 <section class="book-bank" id="libro-5">
 <div class="section-heading">
 <div>
 <p class="kicker">Cutnell · Zanichelli</p>
-<h3>Esercizi del libro</h3>
+<h3>Autonomia in classe e compiti sul libro</h3>
 </div>
 </div>
 <p class="screen">Apri la pagina indicata per leggere dati e figure. Quelli segnati Aula e Casa fanno parte della rotta. Gli altri servono per recuperare o allenarti.</p>
@@ -142,10 +133,10 @@
 </p>
 </div>
 </header>
-<p>Ricava la differenza di potenziale da Q e C.</p>
+<p>Ricava la differenza di potenziale da q e C.</p>
 <details class="hint">
 <summary>Apri un suggerimento</summary>
-<p>Fai prima il rapporto Q/C.</p>
+<p>Fai prima il rapporto q/C.</p>
 </details>
 <details class="solution">
 <summary>Verifica lo svolgimento</summary>
@@ -167,7 +158,7 @@
 </details>
 <details class="solution">
 <summary>Verifica lo svolgimento</summary>
-<p>Q finale = (5,3 × 10⁻⁵ C)(9 V/6 V) ≈ 8,0 × 10⁻⁵ C.</p>
+<p>q finale = (5,3 × 10⁻⁵ C)(9 V/6 V) ≈ 8,0 × 10⁻⁵ C.</p>
 </details>
 </article>
 <article id="libro-18-62" class="task book-task is-allenamento">
@@ -185,7 +176,7 @@
 </details>
 <details class="solution">
 <summary>Verifica lo svolgimento</summary>
-<p>Q = CV = (2,5 × 10⁻⁸ F)(450 V) = 1,125 × 10⁻⁵ C. N = Q/e ≈ 7,0 × 10¹³.</p>
+<p>q = CV = (2,5 × 10⁻⁸ F)(450 V) = 1,125 × 10⁻⁵ C. N = q/e ≈ 7,0 × 10¹³.</p>
 </details>
 </article>
 <article id="libro-18-49" class="task book-task is-sfida">
@@ -208,26 +199,26 @@
 </article>
 </div>
 </section>
-<h3>Allenamento senza manuale</h3>
+<h3>Alternativa senza manuale</h3>
 <article class="task">
 <h4>E1 · In classe</h4>
-<p>Un condensatore da 4,0 μF è collegato a 9,0 V. Calcola Q. Se lo stacchi e raddoppi C cambiando la geometria, trova il nuovo V<sub>c</sub>.</p><label class="screen">Il tuo svolgimento<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
+<p>Un condensatore da 4,0 μF è collegato a 9,0 V. Calcola q. Se lo stacchi e raddoppi C cambiando la geometria, trova il nuovo V.</p><label class="screen">Il tuo svolgimento<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
 <details class="hint">
 <summary>Aiuto 1 · Da dove partire</summary>
 <p>Dopo il distacco individua la grandezza che resta costante.</p>
 </details>
 <details class="hint">
 <summary>Aiuto 2 · Passaggio successivo</summary>
-<p>Calcola prima Q = CV, poi dividi Q per la nuova capacità.</p>
+<p>Calcola prima q = CV, poi dividi q per la nuova capacità.</p>
 </details>
 <details class="solution">
 <summary>Controlla la soluzione</summary>
-<p>Q = 36 μC. Con C = 8,0 μF e Q costante, Vc = 4,5 V.</p>
+<p>q = 36 μC. Con C = 8,0 μF e q costante, V = 4,5 V.</p>
 </details>
 </article>
 <article class="task">
 <h4>E2 · A casa</h4>
-<p>Due armature quadrate di lato 8,0 cm sono separate di 2,0 mm nel vuoto. Il condensatore è a 6,0 V. Calcola C in pF e Q in pC.</p><label class="screen">Il tuo svolgimento<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
+<p>Due armature quadrate di lato 8,0 cm sono separate di 2,0 mm nel vuoto. Il condensatore è a 6,0 V. Calcola C in pF e q in pC.</p><label class="screen">Il tuo svolgimento<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
 <details class="hint">
 <summary>Aiuto 1 · Da dove partire</summary>
 <p>Converti in metri prima di elevare il lato al quadrato.</p>
@@ -238,19 +229,19 @@
 </details>
 <details class="solution">
 <summary>Controlla la soluzione</summary>
-<p>C ≈ 28,3 pF e Q ≈ 170 pC.</p>
+<p>C ≈ 28,3 pF e q ≈ 170 pC.</p>
 </details>
 </article>
 <article class="task">
 <h4>E3 · Sfida</h4>
-<p>Un condensatore piano parte con Vc = 10 V e d = 1,0 mm nel vuoto. Si raddoppia d senza cambiare A. Trova C finale/C iniziale, Vc finale ed E finale con batteria collegata e con armature isolate.</p><label class="screen">Il tuo svolgimento<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
+<p>Un condensatore piano parte con V = 10 V e d = 1,0 mm nel vuoto. Si raddoppia d senza cambiare A. Trova C finale/C iniziale, V finale ed E finale con batteria collegata e con armature isolate.</p><label class="screen">Il tuo svolgimento<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
 <details class="hint">
 <summary>Aiuto 1 · Da dove partire</summary>
 <p>La geometria cambia allo stesso modo nei due esperimenti.</p>
 </details>
 <details class="hint">
 <summary>Aiuto 2 · Passaggio successivo</summary>
-<p>Con batteria Vc resta 10 V. Da isolato Q resta costante.</p>
+<p>Con batteria V resta 10 V. Da isolato q resta costante.</p>
 </details>
 <details class="solution">
 <summary>Controlla la soluzione</summary>
@@ -267,13 +258,25 @@
 </article>
 <article class="task">
 <h4>Prima di chiudere</h4>
-<p>Se raddoppi d a condensatore isolato e la carica è già presente, come cambia V<sub>c</sub>? Quale ipotesi usi sul campo?</p><label class="screen">In una o due frasi<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
+<p>Se raddoppi d a condensatore isolato e la carica è già presente, come cambia V? Quale ipotesi usi sul campo?</p><label class="screen">In una o due frasi<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
 <details class="solution">
 <summary>Controlla la risposta</summary>
-<p>C dimezza, Vc raddoppia perché Q è costante. Si usa il modello piano con effetti di bordo trascurati.</p>
+<p>C dimezza, V raddoppia perché q è costante. Si usa il modello piano con effetti di bordo trascurati.</p>
 </details>
 </article>
-</section><nav class="page-sequence" aria-label="Progressione delle lezioni"><a class="pill-link" href="lezione-4.html">← Lezione 4</a><a class="pill-link" href="lezione-6.html">Lezione 6 →</a></nav>
+<details class="screen laboratorio"><summary>Laboratorio facoltativo · fai una previsione e provala</summary><div class="question">
+<h3>Prima di usare il modello</h3>
+<p>Un condensatore contiene due armature separate da un isolante. Raddoppiare la distanza fa raddoppiare o dimezzare la capacità? Che cosa cambia se è ancora collegato alla batteria?</p><label class="screen">Completa due righe prima di usare il modello: «collegato, resta costante…» e «isolato dopo il distacco, resta costante…».<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
+</div>
+<h3>Metti alla prova le idee</h3>
+<div class="lab screen" data-lab="capacita">
+<h4>Il condominio delle armature</h4>
+<p>Parti dai valori iniziali. Raddoppia d con la batteria collegata e poi ripeti passando a condensatore isolato prima di cambiare d. Confronta C, q, V, E. Ripeti inserendo il dielettrico.</p>
+<form><label>Vincolo <select name="modo"><option value="batteria">Batteria collegata</option><option value="isolato">Isolato dopo il distacco</option></select></label><label>Area A (cm²) <input name="a" type="range" min="50" max="250" step="25" value="100"> <span class="range-value" aria-hidden="true">100</span></label><label>Distanza d (mm) <input name="d" type="range" min="0.5" max="3.5" step="0.25" value="1"> <span class="range-value" aria-hidden="true">1</span></label><label>Dielettrico <select name="er"><option value="1">Vuoto (εᵣ = 1)</option><option value="2">εᵣ = 2</option><option value="4">εᵣ = 4</option></select></label><button type="reset">Ripristina valori</button>
+</form><svg viewBox="0 0 660 300" role="img" aria-label="Condensatore piano e armature"></svg><output aria-live="polite"></output>
+<p class="book">Stato iniziale di riferimento per l’isolamento: A = 100 cm², d = 1 mm, vuoto, V = 12 V. La distanza nel disegno è indicativa.</p><noscript>Per interagire con il modello abilita JavaScript.</noscript>
+</div>
+</details></section><nav class="page-sequence" aria-label="Progressione delle lezioni"><a class="pill-link" href="lezione-4.html">← Lezione 4</a><a class="pill-link" href="lezione-6.html">Lezione 6 →</a></nav>
 </main>
 </body>
 </html>
