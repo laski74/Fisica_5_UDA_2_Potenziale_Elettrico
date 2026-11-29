@@ -2,7 +2,7 @@
 <html lang="it">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Fisica · Campo elettrico e potenziale · L3 · Quanto costa montare tre cariche?</title><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23184939'/%3E%3Cpath d='M23 14v36m18-36v36M6 32h17m18 0h17' stroke='%23daf7e5' stroke-width='5'/%3E%3Cpath d='M9 12h10m-5-5v10m32 0h10' stroke='%23ffc282' stroke-width='3'/%3E%3C/svg%3E"><link rel="stylesheet" href="stile.css"><script>window.MathJax={options:{enableMenu:false}};</script><script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script><script defer src="interazioni.js"></script><script defer src="simulazioni.js"></script>
 
-<link rel="stylesheet" href="fumetti/fumetti.css"><script defer src="fumetti/fumetti.js"></script></head>
+<link rel="stylesheet" href="fumetti/fumetti.css"><script defer src="fumetti/fumetti.js"></script><script defer src="animazioni-uda.js"></script></head>
 <body class="student study-edition inner-page"><a href="#contenuto" class="skip">Vai al contenuto</a>
 <header class="hero">
 <div class="wrap hero-layout">
@@ -51,8 +51,9 @@
 <p>Per due cariche puntiformi nel vuoto scegli U = 0 quando la <mark class="key-term">distanza tende all’infinito</mark>. <strong>U è l’energia associata alla configurazione</strong>. Coincide con il lavoro esterno necessario per costruire lentamente la coppia partendo da molto lontano. Se le cariche sono concordi, per avvicinarle devi vincere la repulsione e U è positiva. Se sono discordi, durante l’avvicinamento il campo compie lavoro positivo e l’agente esterno trattiene le cariche. U è negativa.</p>
 <p>La legge per U ha r al denominatore. Il modulo della forza ha r². Raddoppiando la distanza si dimezza |U| e si riduce a un quarto il modulo della forza.</p>
 <div class="equation-grid">
-<div class="equation-tile"><math display="block"><msub><mi>U</mi><mi>12</mi></msub><mo>=</mo><mi>k</mi><mfrac><mrow><msub><mi>q</mi><mn>1</mn></msub><msub><mi>q</mi><mn>2</mn></msub></mrow><msub><mi>r</mi><mn>12</mn></msub></mfrac></math>
+<div class="equation-tile"><math display="block"><msub><mi>U</mi><mn>12</mn></msub><mo>=</mo><mi>k</mi><mfrac><mrow><msub><mi>q</mi><mn>1</mn></msub><msub><mi>q</mi><mn>2</mn></msub></mrow><msub><mi>r</mi><mn>12</mn></msub></mfrac></math>
 <p>Energia della coppia in J. Usa i segni delle cariche e U = 0 a distanza infinita.</p>
+<p class="dsa-verbal">Si legge: energia della coppia uno-due uguale a k per q uno per q due diviso distanza uno-due.</p>
 </div>
 </div>
 </section>
@@ -61,10 +62,12 @@
 <p>Porta una carica alla volta nella configurazione. La prima non trova altre cariche. La seconda interagisce con la prima. La terza interagisce con entrambe. Ottieni <mark class="key-term">tre contributi</mark>, ciascuno con la distanza e il prodotto dei segni della rispettiva coppia.</p>
 <p>Per quattro cariche annota <strong>12, 13, 14, 23, 24, 34</strong>. Se <mark class="key-term">una sola carica cambia posizione</mark>, lascia perdere nel confronto i termini che rimangono uguali. Per trovare il lavoro del campo sottrai l’energia finale da quella iniziale.</p>
 <div class="equation-grid">
-<div class="equation-tile"><math display="block"><msub><mi><mi>U</mi></mi><mtext>tot</mtext></msub><mo>=</mo><msub><mi>U</mi><mi>12</mi></msub><mo>+</mo><msub><mi>U</mi><mi>13</mi></msub><mo>+</mo><msub><mi>U</mi><mi>23</mi></msub></math>
+<div class="equation-tile"><math display="block"><msub><mi>U</mi><mtext>tot</mtext></msub><mo>=</mo><msub><mi>U</mi><mn>12</mn></msub><mo>+</mo><msub><mi>U</mi><mn>13</mn></msub><mo>+</mo><msub><mi>U</mi><mn>23</mn></msub></math>
 <p>Esempio con tre cariche. Ogni coppia compare una sola volta.</p>
+<p class="dsa-verbal">Si legge: energia totale uguale alla somma dei tre contributi di coppia senza doppioni.</p>
 </div>
 </div>
+<div class="motion-lab screen" data-motion-lab="assemblaggio"></div>
 </section>
 <section class="theory-cycle">
 <h4>Quattro cariche in fila</h4>

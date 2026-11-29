@@ -31,6 +31,13 @@
 <h2>Mappa concettuale</h2>
 </div><a class="pill-link" href="formule.html">Apri il formulario</a>
 </div>
+<div class="map-filter-bar no-print" role="group" aria-label="Evidenzia un percorso nella mappa">
+<span>Evidenzia percorso:</span>
+<button type="button" data-chain="all" aria-pressed="true">Tutto</button>
+<button type="button" data-chain="field" aria-pressed="false">Campo E e flusso</button>
+<button type="button" data-chain="energy" aria-pressed="false">Energia U e lavoro</button>
+<button type="button" data-chain="potential" aria-pressed="false">Potenziale V e capacità</button>
+</div>
 <figure class="concept-figure">
 <div class="concept-viewport" role="region" aria-label="Diagramma navigabile dei concetti" tabindex="0">
 <svg class="concept-diagram" viewBox="0 0 1100 524" role="group" aria-labelledby="concept-title concept-description">
@@ -122,5 +129,39 @@
 </div>
 </section>
 </main>
+<script>
+(() => {
+  const buttons = [...document.querySelectorAll('.map-filter-bar button')];
+  const nodes = [...document.querySelectorAll('.concept-node')];
+  const edges = [...document.querySelectorAll('.concept-edges path')];
+  const cards = [...document.querySelectorAll('.atlas-map .map-node')];
+  const chainClasses = {
+    field: ['source', 'field'],
+    energy: ['source', 'energy'],
+    potential: ['source', 'potential']
+  };
+  const cardChains = [
+    ['field'], ['field'], ['energy'], ['energy'], ['potential'], ['potential'], ['energy', 'potential']
+  ];
+  buttons.forEach(btn => btn.addEventListener('click', () => {
+    const chain = btn.dataset.chain;
+    buttons.forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+    if (chain === 'all') {
+      nodes.forEach(n => n.classList.remove('is-dimmed', 'is-highlighted'));
+      edges.forEach(e => e.classList.remove('is-dimmed'));
+      cards.forEach(c => c.classList.remove('is-dimmed'));
+      return;
+    }
+    const allowed = chainClasses[chain];
+    nodes.forEach(n => {
+      const match = allowed.some(cls => n.classList.contains(cls));
+      n.classList.toggle('is-dimmed', !match);
+      n.classList.toggle('is-highlighted', match && !n.classList.contains('source'));
+    });
+    edges.forEach(e => e.classList.toggle('is-dimmed', true));
+    cards.forEach((c, i) => c.classList.toggle('is-dimmed', !cardChains[i]?.includes(chain)));
+  }));
+})();
+</script>
 </body>
 </html>

@@ -2,7 +2,7 @@
 <html lang="it">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Fisica · Campo elettrico e potenziale · L4 · Una mappa dei volt</title><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23184939'/%3E%3Cpath d='M23 14v36m18-36v36M6 32h17m18 0h17' stroke='%23daf7e5' stroke-width='5'/%3E%3Cpath d='M9 12h10m-5-5v10m32 0h10' stroke='%23ffc282' stroke-width='3'/%3E%3C/svg%3E"><link rel="stylesheet" href="stile.css"><script>window.MathJax={options:{enableMenu:false}};</script><script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script><script defer src="interazioni.js"></script><script defer src="simulazioni.js"></script>
 
-<link rel="stylesheet" href="fumetti/fumetti.css"><script defer src="fumetti/fumetti.js"></script></head>
+<link rel="stylesheet" href="fumetti/fumetti.css"><script defer src="fumetti/fumetti.js"></script><script defer src="animazioni-uda.js"></script></head>
 <body class="student study-edition inner-page"><a href="#contenuto" class="skip">Vai al contenuto</a>
 <header class="hero">
 <div class="wrap hero-layout">
@@ -51,17 +51,21 @@
 <p>Il <strong>potenziale in P</strong> è l’energia potenziale per unità di carica di prova in P, <mark class="key-term">fissato uno zero</mark>. È uno scalare del campo delle sorgenti. Cambiare la carica di prova cambia U in proporzione e lascia V invariato. Se aggiungi la stessa costante a tutti i potenziali, ogni differenza resta uguale.</p>
 <p>La <strong>differenza di potenziale da A a B</strong> è il <mark class="key-term">valore in B meno quello in A</mark>. Dice quanta energia potenziale acquista un coulomb di carica positiva. Per risalire al lavoro del campo si cambia segno. Con carica negativa, una differenza di potenziale positiva corrisponde invece a una diminuzione di U.</p>
 <div class="equation-grid">
-<div class="equation-tile"><math display="block"><mi>V</mi><mrow><mo>(</mo><mi>P</mi><mo>)</mo></mrow><mo>=</mo><mfrac><mi>U</mi><mrow><mo>(</mo><mi>P</mi><mo>)</mo></mrow><msub><mi>q</mi><mn>0</mn></msub></mfrac></math>
+<div class="equation-tile"><math display="block"><mi>V</mi><mrow><mo>(</mo><mi>P</mi><mo>)</mo></mrow><mo>=</mo><mfrac><mrow><mi>U</mi><mrow><mo>(</mo><mi>P</mi><mo>)</mo></mrow></mrow><msub><mi>q</mi><mn>0</mn></msub></mfrac></math>
 <p>Potenziale in volt, o joule per coulomb. U riguarda la carica di prova nelle sorgenti fissate.</p>
+<p class="dsa-verbal">Si legge: potenziale in P uguale a energia potenziale in P diviso carica di prova.</p>
 </div>
 <div class="equation-tile"><math display="block"><mrow><mi>Δ</mi><mi>V</mi></mrow><mo>=</mo><msub><mi>V</mi><mi>B</mi></msub><mo>−</mo><msub><mi>V</mi><mi>A</mi></msub><mo>=</mo><mo>−</mo><mfrac><msub><mi>L</mi><mrow><mi>A</mi><mi>B</mi></mrow></msub><msub><mi>q</mi><mn>0</mn></msub></mfrac></math>
 <p>Differenza finale meno iniziale. Vale per ogni cammino elettrostatico fra A e B.</p>
+<p class="dsa-verbal">Si legge: delta V uguale a V finale meno V iniziale, uguale a meno lavoro diviso carica di prova.</p>
 </div>
 <div class="equation-tile"><math display="block"><mrow><mi>Δ</mi><mi>U</mi></mrow><mo>=</mo><msub><mi>q</mi><mn>0</mn></msub><mrow><mi>Δ</mi><mi>V</mi></mrow></math>
 <p>Per passare da volt a joule moltiplica per la carica in coulomb, con segno.</p>
+<p class="dsa-verbal">Si legge: variazione di energia potenziale uguale a carica per delta V.</p>
 </div>
 <div class="equation-tile"><math display="block"><msub><mi>L</mi><mrow><mi>A</mi><mi>B</mi></mrow></msub><mo>=</mo><msub><mi>q</mi><mn>0</mn></msub><mrow><mo>(</mo><msub><mi>V</mi><mi>A</mi></msub><mo>−</mo><msub><mi>V</mi><mi>B</mi></msub><mo>)</mo></mrow></math>
 <p>Il campo fa lavoro positivo quando la carica diminuisce la propria energia potenziale.</p>
+<p class="dsa-verbal">Si legge: lavoro da A a B uguale a carica per V iniziale meno V finale.</p>
 </div>
 </div>
 </section>
@@ -72,11 +76,14 @@
 <div class="equation-grid">
 <div class="equation-tile"><math display="block"><mi>V</mi><mrow><mo>(</mo><mi>P</mi><mo>)</mo></mrow><mo>=</mo><mi>k</mi><mfrac><mi>q</mi><mi>r</mi></mfrac></math>
 <p>Una sorgente puntiforme nel vuoto. Conserva il segno di q e scegli V nullo all’infinito.</p>
+<p class="dsa-verbal">Si legge: potenziale in P uguale a k per carica sorgente diviso distanza.</p>
 </div>
-<div class="equation-tile"><math display="block"><msub><mi><mi>V</mi></mi><mtext>tot</mtext></msub><mo>=</mo><msub><mi>V</mi><mi>1</mi></msub><mo>+</mo><msub><mi>V</mi><mi>2</mi></msub><mo>+</mo><mo>…</mo></math>
+<div class="equation-tile"><math display="block"><msub><mi>V</mi><mtext>tot</mtext></msub><mo>=</mo><msub><mi>V</mi><mn>1</mn></msub><mo>+</mo><msub><mi>V</mi><mn>2</mn></msub><mo>+</mo><mo>…</mo></math>
 <p>Potenziale totale nel punto P. Somma <mark class="key-term">scalare</mark>, con lo stesso riferimento per tutti i contributi.</p>
+<p class="dsa-verbal">Si legge: potenziale totale uguale alla somma algebrica dei singoli potenziali.</p>
 </div>
 </div>
+<div data-fumetto="trappolaZero"></div>
 </section>
 <section class="theory-cycle">
 <h4>Leggere le equipotenziali</h4>
@@ -86,8 +93,10 @@
 <div class="equation-grid">
 <div class="equation-tile"><math display="block"><msub><mi>E</mi><mi>x</mi></msub><mo>=</mo><mo>−</mo><mfrac><mrow><mi>Δ</mi><mi>V</mi></mrow><mrow><mi>Δ</mi><mi>x</mi></mrow></mfrac></math>
 <p>In campo uniforme fornisce la componente lungo x. In campo variabile il rapporto su un tratto dà una media.</p>
+<p class="dsa-verbal">Si legge: componente x del campo uguale a meno variazione di V diviso spostamento lungo x.</p>
 </div>
 </div>
+<div class="motion-lab screen" data-motion-lab="collina-potenziale"></div>
 </section>
 </div><aside class="story">
 <h4>Molti volt per metro, pochi volt in tutto</h4>
@@ -324,9 +333,9 @@
 <div class="lab screen" data-lab="potenziale">
 <h4>Cartografia dei volt</h4>
 <p>Confronta il dipolo con due cariche positive. Leggi V ed E nel punto P. Sposta P lungo l’asse verticale passante per il centro nel caso del dipolo. Che cosa succede a V? Osserva le frecce rispetto alle curve.</p>
-<form><label>Sorgenti <select name="sorgenti"><option value="dipole">Dipolo</option><option value="equal">Due positive</option><option value="one">Una positiva</option></select></label><label>Ascissa di P (m) <input name="x" type="range" min="-1.2" max="1.2" step="0.05" value="0"> <span class="range-value" aria-hidden="true">0</span></label><label>Ordinata di P (m) <input name="y" type="range" min="-0.55" max="0.55" step="0.05" value="0.25"> <span class="range-value" aria-hidden="true">0.25</span></label><button type="reset">Ripristina valori</button>
+<form><label>Sorgenti <select name="sorgenti"><option value="dipole">Dipolo (+, −)</option><option value="equal">Due positive (+, +)</option><option value="one">Una positiva (+)</option><option value="oneNeg">Una negativa (−)</option><option value="uniform">Campo uniforme (piastre)</option></select></label><label>Ascissa di P (m) <input name="x" type="range" min="-1.2" max="1.2" step="0.05" value="0"> <span class="range-value" aria-hidden="true">0</span></label><label>Ordinata di P (m) <input name="y" type="range" min="-0.55" max="0.55" step="0.05" value="0.25"> <span class="range-value" aria-hidden="true">0.25</span></label><button type="reset">Ripristina valori</button>
 </form><svg viewBox="0 0 660 300" role="img" aria-label="Curve equipotenziali e vettori di campo"></svg><output aria-live="polite"></output>
-<p class="book">Curve a potenziale negativo tratteggiate in blu, positive in arancio, curva a zero più spessa. I vettori del campo sono in verde e la freccia più spessa indica E in P.</p><noscript>Per interagire con il modello abilita JavaScript.</noscript>
+<p class="book">Curve a potenziale negativo tratteggiate in blu, positive in rosso/arancio, curva a zero più spessa, con etichette in volt. I vettori del campo sono in verde, la freccia più spessa indica E in P e il punto A permette di leggere ΔV(A→P).</p><noscript>Per interagire con il modello abilita JavaScript.</noscript>
 </div>
 </details></section><nav class="page-sequence" aria-label="Progressione delle lezioni"><a class="pill-link" href="lezione-3.html">← Lezione 3</a><a class="pill-link" href="lezione-5.html">Lezione 5 →</a></nav>
 </main>

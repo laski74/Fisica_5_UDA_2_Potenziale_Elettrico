@@ -3,10 +3,16 @@
 const body = document.body;
 const saved = (key, value) => {
   try {
-    if (value === undefined) return localStorage.getItem(key);
+    if (value === undefined) return localStorage.getItem(key) ?? sessionStorage.getItem(key);
     localStorage.setItem(key, value);
+    sessionStorage.setItem(key, value);
   } catch {
-    // Local storage can be disabled when opening a local copy.
+    try {
+      if (value === undefined) return sessionStorage.getItem(key);
+      sessionStorage.setItem(key, value);
+    } catch {
+      // Storage can be disabled when opening a local copy.
+    }
   }
 };
 function toggleMode(id, className) {
@@ -26,15 +32,24 @@ function toggleMode(id, className) {
 }
 toggleMode('dark', 'dark');
 toggleMode('dsa', 'dsa-mode');
-const classes = { '5CLL': 'Liceo linguistico', '5DSU': 'Scienze umane' };
+const classes = {
+  '5CLL': '5CLL · Liceo linguistico',
+  '5DSU': '5DSU · Scienze umane',
+  'all': '5CLL · Liceo linguistico / 5DSU · Scienze umane'
+};
 const classSelect = document.getElementById('classe');
 if (classSelect) {
-  const restored = saved('monti-fisica2-classe');
-  if (classes[restored]) classSelect.value = restored;
+  const isTeacher = body.classList.contains('teacher');
+  const storageKey = isTeacher ? 'monti-fisica2-guida-classe' : 'monti-fisica2-classe';
+  const restored = saved(storageKey);
+  if (restored && [...classSelect.options].some(opt => opt.value === restored)) {
+    classSelect.value = restored;
+  }
   function updateClass() {
-    const label = classSelect.value + ' · ' + classes[classSelect.value];
+    const val = classSelect.value;
+    const label = classes[val] || classes['5CLL'];
     document.querySelectorAll('[data-class-label]').forEach(node => { node.textContent = label; });
-    saved('monti-fisica2-classe', classSelect.value);
+    saved(storageKey, val);
   }
   classSelect.addEventListener('change', updateClass);
   updateClass();
@@ -160,17 +175,31 @@ if (imageLinks.length) {
   const preview = document.createElement('dialog');
   preview.className = 'anteprima-libro';
   preview.setAttribute('aria-labelledby','titolo-anteprima');
-  preview.innerHTML = '<div><strong id="titolo-anteprima">Pagina del manuale</strong><form method="dialog"><button aria-label="Chiudi anteprima" autofocus>×</button></form></div><img alt="">';
+  preview.innerHTML = '<div><strong id="titolo-anteprima">Pagina del manuale</strong><form method="dialog"><button aria-label="Chiudi anteprima" autofocus>×</button></form></div><img alt=""><p class="anteprima-errore" hidden>Immagine non disponibile in questa posizione.</p>';
   body.append(preview);
   const picture = preview.querySelector('img');
+  const errBox = preview.querySelector('.anteprima-errore');
   let opener;
   imageLinks.forEach(link => link.addEventListener('click', event => {
     if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
     opener = link;
+    picture.hidden = false;
+    errBox.hidden = true;
     picture.src = link.href;
     picture.alt = 'Pagina del manuale · ' + link.textContent.trim();
+    body.classList.add('book-open');
     preview.showModal();
   }));
-  preview.addEventListener('close', () => opener?.focus({preventScroll:true}));
+  picture.addEventListener('error', () => {
+    picture.hidden = true;
+    errBox.hidden = false;
+  });
+  preview.addEventListener('click', event => {
+    if (event.target === preview) preview.close();
+  });
+  preview.addEventListener('close', () => {
+    body.classList.remove('book-open');
+    opener?.focus({preventScroll:true});
+  });
 }

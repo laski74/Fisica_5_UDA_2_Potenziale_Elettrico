@@ -4,7 +4,7 @@ body.dark{color-scheme:dark;--page:#10241e;--paper:#192f28;--ink:#f3fbf6;--sub:#
 *{box-sizing:border-box}html{scroll-padding-top:6rem}body{margin:0;background:var(--page);color:var(--ink);font:1.07rem/1.62 "Atkinson Hyperlegible Next","Atkinson Hyperlegible",Arial,sans-serif}
 body.dsa-mode{font:1.17rem/1.85 Arial,sans-serif;letter-spacing:.026em;word-spacing:.08em}
 h1,h2,h3,h4,p,ol,ul,figure{margin-top:0}h1,h2,h3,h4{line-height:1.16;text-wrap:balance}h2,h3{color:var(--green)}h4{font-size:1.05em;margin-bottom:.4rem}p,ol,ul{margin-bottom:.85rem}li+li{margin-top:.32rem}
-a{color:var(--teal);text-underline-offset:.2em}button,input,select,textarea{font:inherit;color:inherit}button,select{background:var(--paper);border:1px solid var(--rule);border-radius:.45rem;padding:.32rem .66rem}button,summary,select{cursor:pointer}button[aria-pressed="true"]{background:var(--teal-bg);border-color:var(--teal);color:var(--teal)}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+a{color:var(--teal);text-underline-offset:.2em}button,input,select,textarea{font:inherit;color:inherit}button,select{background:var(--paper);border:1px solid var(--rule);border-radius:.45rem;padding:.32rem .66rem}select option{background:var(--paper);color:var(--ink)}button,summary,select{cursor:pointer}button[aria-pressed="true"]{background:var(--teal-bg);border-color:var(--teal);color:var(--teal)}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 .wrap{width:min(74rem,100% - 2.5rem);margin:auto}.hero{background:var(--head);color:white;padding:1.15rem 0 1.2rem;border-bottom:.25rem solid #78b694}.hero p{margin:0;color:#def3e7}.hero h1{font-size:clamp(1.8rem,4.6vw,3.15rem);margin:.18rem 0 .24rem}.meta{font-size:.86rem;letter-spacing:.055em;font-weight:700}
 .dock{position:sticky;top:0;z-index:3;background:var(--paper);border-bottom:1px solid var(--rule);box-shadow:0 .2rem .7rem #172d2414}.dock .wrap{display:flex;gap:.55rem 1.2rem;flex-wrap:wrap;align-items:center;justify-content:space-between;padding-block:.52rem}.nav,.tools{display:flex;align-items:center;gap:.46rem;flex-wrap:wrap}.nav a{font-size:.92rem;font-weight:700;padding:.25rem .37rem;white-space:nowrap}.tools{font-size:.85rem}.tools select{padding:.2rem .32rem}
 .skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:.2rem;z-index:10;background:var(--paper);padding:.6rem}
@@ -409,4 +409,75 @@ body.dark{--copper:#ffd196;--copper-light:#3c3123;--blue:#c1e4fc;--blue-light:#2
 .anteprima-libro::backdrop { background:#102019cc; }
 .anteprima-libro > div { position:sticky; top:0; display:flex; align-items:center; justify-content:space-between; gap:1rem; padding:.5rem .9rem; background:var(--paper); border-bottom:1px solid var(--rule); }
 .anteprima-libro img { display:block; width:100%; height:auto; }
+.anteprima-errore { padding:1rem; color:var(--amber); font-weight:700; }
+body.book-open { overflow:hidden; }
 @media print { .anteprima-libro { display:none!important; } }
+
+/* Lettura verbale formule in modalita DSA/BES */
+.dsa-verbal { display:none; margin:.45rem 0 0!important; padding:.38rem .55rem; border-radius:.38rem; background:var(--paper); border-left:3px solid var(--accent); font-size:.9rem!important; color:var(--ink)!important; }
+body.dsa-mode .dsa-verbal { display:block; }
+
+/* Laboratori animati governabili (L1, L3, L4) */
+.motion-lab { margin:1.25rem 0; padding:clamp(.85rem,2.4vw,1.25rem); border:1px solid var(--rule); border-left:.3rem solid var(--accent); border-radius:.8rem; background:var(--lab-paper,var(--teal-bg)); }
+.motion-head { display:flex; justify-content:space-between; align-items:start; gap:.75rem; flex-wrap:wrap; margin-bottom:.55rem; }
+.motion-head h4 { margin:0; font-size:1.15rem; color:var(--lab-ink,var(--green)); }
+.motion-head .kicker { margin:0 0 .2rem; }
+.motion-desc { margin:0 0 .65rem; max-width:76ch; font-size:.95rem; }
+.motion-pills, .motion-controls, .motion-subcontrols { display:flex; flex-wrap:wrap; align-items:center; gap:.42rem .65rem; }
+.motion-subcontrols { margin-bottom:.65rem; font-size:.92rem; }
+.motion-controls { margin-top:.65rem; }
+.motion-pills button[aria-pressed="true"] { background:var(--green); border-color:var(--green); color:var(--paper); font-weight:750; }
+.primary-btn { background:var(--teal); border-color:var(--teal); color:var(--paper); font-weight:750; }
+.motion-svg { display:block; width:100%; height:auto; max-height:300px; background:var(--stage); border:1px solid var(--rule); border-radius:.6rem; }
+.motion-readout { display:block; margin-top:.6rem; padding:.5rem .75rem; border-radius:.45rem; background:var(--paper); border:1px solid var(--rule); font-weight:700; font-size:.94rem; }
+.motion-ledger { margin-top:.65rem; padding:.6rem .85rem; border-radius:.5rem; background:var(--paper); border:1px solid var(--rule); font-size:.94rem; }
+.motion-ledger ol { margin:.2rem 0 .4rem; padding-left:1.3rem; }
+.ledger-total { margin:0; font-weight:700; color:var(--teal); }
+.motion-note { color:var(--sub); font-size:.9em; }
+.hill-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.7rem; }
+@media (max-width:46rem) { .hill-grid { grid-template-columns:1fr; } }
+
+/* Flashcard 3D interattive */
+.card-toolbar { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:.65rem; margin:1rem 0; }
+.card-filters { display:flex; flex-wrap:wrap; gap:.38rem; }
+.card-filters button[aria-pressed="true"] { background:var(--green); border-color:var(--green); color:var(--paper); font-weight:750; }
+.card-stats { font-size:.92rem; font-weight:700; color:var(--sub); }
+.flip-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.85rem; margin:.65rem 0 1.4rem; }
+.flip-item { display:flex; flex-direction:column; gap:.35rem; }
+.flip-item[hidden] { display:none; }
+.flip-card { position:relative; display:grid; width:100%; padding:0; text-align:left; border:0; background:none; perspective:900px; font-size:1rem; }
+.flip-inner { display:grid; transform-style:preserve-3d; transition:transform .45s cubic-bezier(.2,.65,.3,1); }
+.flip-card[aria-pressed="true"] .flip-inner { transform:rotateY(180deg); }
+.flip-face { grid-area:1/1; display:flex; flex-direction:column; justify-content:space-between; gap:.55rem; min-height:11.5rem; padding:.95rem; border-radius:.78rem; border:1px solid var(--rule); border-top:.25rem solid var(--teal); backface-visibility:hidden; background:var(--teal-bg); color:var(--ink); box-shadow:0 .22rem .65rem #172d2412; }
+.flip-item.is-deep .flip-front { border-top-color:var(--accent); background:var(--formula-paper,var(--blue-light)); }
+.flip-back { transform:rotateY(180deg); border-top-color:var(--amber); background:var(--amber-bg); }
+.flip-tag { font-size:.76rem; font-weight:800; text-transform:uppercase; letter-spacing:.05em; color:var(--sub); }
+.flip-q { font-weight:750; font-size:1.01rem; line-height:1.38; }
+.flip-a { margin:0; font-size:.94rem; line-height:1.45; }
+.memory-hook { font-size:.86rem; padding-top:.45rem; border-top:1px solid var(--rule); color:var(--amber); font-weight:700; }
+.flip-foot { display:flex; justify-content:space-between; align-items:center; gap:.5rem; font-size:.84rem; }
+.review-btn { font-size:.8rem; padding:.22rem .55rem; }
+.review-btn[aria-pressed="true"] { background:var(--amber-bg); border-color:var(--amber); color:var(--amber); font-weight:750; }
+@media (max-width:56rem) { .flip-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media (max-width:36rem) { .flip-grid { grid-template-columns:1fr; } }
+@media (prefers-reduced-motion:reduce) {
+  .flip-inner { transform:none!important; transition:none!important; }
+  .flip-face { transform:none!important; visibility:hidden; }
+  .flip-face[aria-hidden="false"] { visibility:visible; }
+}
+@media print {
+  .motion-lab, .card-toolbar, .flip-foot, .map-filter-bar { display:none!important; }
+  .flip-grid { display:grid; grid-template-columns:1fr 1fr; gap:.35rem; }
+  .flip-item { display:block!important; break-inside:avoid; }
+  .flip-card, .flip-inner, .flip-card[aria-pressed="true"] .flip-inner { display:block; transform:none!important; }
+  .flip-front { display:block!important; visibility:visible!important; min-height:0; padding:.38rem .5rem; background:#fff!important; color:#111; border:1px solid #999; box-shadow:none; }
+  .flip-back { display:none!important; }
+}
+
+/* Filtro interattivo mappa concettuale */
+.map-filter-bar { display:flex; flex-wrap:wrap; gap:.42rem; margin:.7rem 0 .2rem; align-items:center; }
+.map-filter-bar button[aria-pressed="true"] { background:var(--green); border-color:var(--green); color:var(--paper); font-weight:750; }
+.concept-node, .concept-edges path, .atlas-map .map-node { transition:opacity .25s ease, filter .25s ease; }
+.is-dimmed { opacity:.22!important; }
+.concept-node.is-highlighted rect { stroke:var(--amber)!important; stroke-width:3.2!important; }
+
