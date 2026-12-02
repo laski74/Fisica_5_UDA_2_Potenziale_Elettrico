@@ -2,7 +2,7 @@
 <html lang="it">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Fisica · Campo elettrico e potenziale · L4 · Una mappa dei volt</title><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23184939'/%3E%3Cpath d='M23 14v36m18-36v36M6 32h17m18 0h17' stroke='%23daf7e5' stroke-width='5'/%3E%3Cpath d='M9 12h10m-5-5v10m32 0h10' stroke='%23ffc282' stroke-width='3'/%3E%3C/svg%3E"><link rel="stylesheet" href="stile.css"><script>window.MathJax={options:{enableMenu:false}};</script><script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script><script defer src="interazioni.js"></script><script defer src="simulazioni.js"></script>
 
-<link rel="stylesheet" href="fumetti/fumetti.css"><script defer src="fumetti/fumetti.js"></script><script defer src="animazioni-uda.js"></script></head>
+<link rel="stylesheet" href="fumetti/fumetti.css"><script defer src="fumetti/fumetti.js"></script><script defer src="animazioni-uda.js"></script><script defer src="fumetti/vignette.js"></script></head>
 <body class="student study-edition inner-page"><a href="#contenuto" class="skip">Vai al contenuto</a>
 <header class="hero">
 <div class="wrap hero-layout">
@@ -16,7 +16,7 @@
 </header>
 <div class="dock">
 <div class="wrap">
-<nav class="nav" aria-label="Indice dell’UDA"><a href="index.html">La rotta</a><a href="lezione-1.html">L1</a><a href="lezione-2.html">L2</a><a href="lezione-3.html">L3</a><a href="lezione-4.html" aria-current="page">L4</a><a href="lezione-5.html">L5</a><a href="lezione-6.html">L6</a><a href="esercizi.html">Esercizi</a><a href="mappa.html">Mappa</a><a href="formule.html">Formule</a><a href="facoltativi.html">Facoltativi</a><a href="flashcard.html">Flashcard</a><a href="allenamento.html">Allenamento</a><a href="autoverifica.html">Autoverifica</a></nav>
+<nav class="nav" aria-label="Indice dell’UDA"><a href="index.html">La rotta</a><a href="prerequisiti.html">Prerequisiti</a><a href="lezione-1.html">L1</a><a href="lezione-2.html">L2</a><a href="lezione-3.html">L3</a><a href="lezione-4.html" aria-current="page">L4</a><a href="lezione-5.html">L5</a><a href="lezione-6.html">L6</a><a href="esercizi.html">Esercizi</a><a href="mappa.html">Mappa</a><a href="formule.html">Formule</a><a href="facoltativi.html">Facoltativi</a><a href="flashcard.html">Flashcard</a><a href="allenamento.html">Allenamento</a><a href="autoverifica.html">Autoverifica</a></nav>
 <div class="tools"><label>Classe <select id="classe"><option>5CLL</option><option>5DSU</option></select></label><button id="dsa" type="button" aria-pressed="false">DSA/BES</button><button type="button" data-details="hint" data-label="aiuti">Apri aiuti</button><button type="button" data-details="solution" data-label="soluzioni">Apri soluzioni</button><button id="dark" type="button" aria-pressed="false">Tema DARK</button><button id="print" type="button">Stampa la lezione</button><a href="consegne.html">Tutte le consegne</a>
 </div>
 </div>
@@ -28,19 +28,9 @@
 <header class="lesson-heading"><p class="kicker">Lezione 4</p>
 <h2>Una mappa dei volt</h2>
 <p class="goal">Potenziale, differenza di potenziale, equipotenziali · Passare dal potenziale al lavoro e leggere direzione e intensità del campo da una mappa.</p></header>
+<nav class="screen page-sequence" aria-label="Fasi della lezione"><a href="#teoria-4">Spiegazione</a><a href="#guidato-4">Esercizio guidato</a><a href="#libro-4">Autonomia</a><a href="#casa-4">A casa</a></nav>
 <div class="screen">
-<p class="recall"><strong>Domande e correzione · 8′</strong> Correggi il calcolo dell’energia di più cariche. Spiega la differenza tra somma per coppie e somma in un punto.</p><h3 id="teoria-4">Definizioni da scrivere</h3><dl class="dettato"><dt>Potenziale</dt><dd>Il potenziale V in un punto è l’energia potenziale elettrica per unità di carica di prova rispetto a un riferimento scelto. V = U/q₀ si legge «energia potenziale divisa per la carica di prova». Fra A e B, ΔV = V<sub>B</sub> − V<sub>A</sub> = ΔU/q₀. Un volt equivale a un joule per coulomb. Il lavoro elettrico si ricava con L<sub>AB</sub> = −q₀ΔV.</dd><dt>Sovrapposizione dei potenziali</dt><dd>I potenziali si sommano algebricamente. Per una sorgente puntiforme nel vuoto, con zero all’infinito, V = kq/r, «costante di Coulomb per la carica sorgente, diviso per la distanza».</dd><dt>Superficie equipotenziale</dt><dd>È una superficie i cui punti hanno lo stesso potenziale. Fra due suoi punti il lavoro elettrico è zero. Dove è diverso da zero, il campo è perpendicolare alla superficie e punta verso potenziali minori.</dd><dt>Elettronvolt</dt><dd>Un elettronvolt è l’energia che una carica di modulo e acquista quando il campo compie lavoro positivo attraverso una differenza di potenziale di modulo 1 V. 1 eV ≈ 1,60 × 10⁻¹⁹ J.</dd></dl><div class="example">
-<h3>Esempio svolto</h3>
-<p>A 0,20 m da +3,0 nC e a 0,30 m da −6,0 nC si trova P. Calcola V(P).</p>
-<ol>
-<li>V₁ ≈ +135 V, V₂ ≈ −180 V.</li>
-<li>V(P) ≈ −45 V rispetto all’infinito.</li>
-<li>Se porti lentamente +2,0 nC dall’infinito a P, ΔU = qV(P) ≈ −9,0 × 10⁻⁸ J e il campo compie lavoro positivo.</li>
-</ol>
-</div></div><h3 id="guidato-4">Esercizio guidato</h3><article class="task"><h4>Primo tentativo</h4><p>A e B sono sulla curva a 40 V. Il punto C è sulla curva a 20 V. Calcola il lavoro del campo su q₀ = +2,0 nC da A a B e da B a C.</p>
-<label class="screen">Il tuo svolgimento<textarea rows="3"></textarea></label>
-<span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
-<details class="hint"><summary>Aiuto 1</summary><p>Calcola finale meno iniziale in ciascuno spostamento.</p></details><details class="hint"><summary>Aiuto 2</summary><p>Usa sempre L<sub>AB</sub> = −q₀ΔV.</p></details><details class="solution"><summary>Controlla lo svolgimento</summary><p>Da A a B, ΔV = 0 e L = 0. Da B a C, ΔV = −20 V e L = +4,0 × 10⁻⁸ J.</p></details></article><div data-fumetto="equipotenziali"></div><div class="screen"><h3>Teoria e figure del manuale</h3>
+<p class="recall"><strong>Richiamo alla lezione precedente</strong> Correggi il calcolo dell’energia di più cariche. Riprendi da L1 il significato di ΔU come valore finale meno valore iniziale.</p><h3 id="teoria-4">Spiegazione frontale</h3><p class="example"><strong>Da una pila ai volt.</strong> Fra i morsetti di una pila da 1,5 V c’è una differenza di potenziale di circa 1,5 V. Per una carica positiva di 1 C, passare dal morsetto negativo a quello positivo corrisponderebbe a un aumento di energia potenziale di 1,5 J. I volt misurano la differenza per coulomb. Per sapere di quanti joule cambia l’energia serve anche la carica, con il suo segno.</p><dl class="dettato"><dt>Potenziale</dt><dd>Il potenziale V in un punto è l’energia potenziale elettrica per unità di carica di prova rispetto a un riferimento scelto. V = U/q₀ si legge «energia potenziale divisa per la carica di prova». Fra A e B, ΔV = V<sub>B</sub> − V<sub>A</sub> = ΔU/q₀. Un volt equivale a un joule per coulomb. Il lavoro elettrico si ricava con L<sub>AB</sub> = −q₀ΔV.</dd><dt>Sovrapposizione dei potenziali</dt><dd>I potenziali si sommano algebricamente. Per una sorgente puntiforme nel vuoto, con zero all’infinito, V = kq/r, «costante di Coulomb per la carica sorgente, diviso per la distanza».</dd><dt>Superficie equipotenziale</dt><dd>È una superficie i cui punti hanno lo stesso potenziale. Fra due suoi punti il lavoro elettrico è zero. Dove è diverso da zero, il campo è perpendicolare alla superficie e punta verso potenziali minori.</dd><dt>Elettronvolt</dt><dd>Un elettronvolt è l’energia che una carica di modulo e acquista quando il campo compie lavoro positivo attraverso una differenza di potenziale di modulo 1 V. 1 eV ≈ 1,60 × 10⁻¹⁹ J.</dd></dl></div><div class="screen"><h3>Teoria e figure del manuale</h3>
 <p class="book lesson-theory"><b>Teoria nel Cutnell</b><span class="theory-main">Cap. 18 · pp. 46–48 potenziale, differenza di potenziale ed elettronvolt; pp. 49–50 potenziale di cariche puntiformi; pp. 50–51 equipotenziali.</span><span class="theory-aside">Facoltativi · pp. 52–53 (esempio 5) dal potenziale al campo; pp. 53–54 circuitazione.</span>
 </p>
 <div class="theory-expanded">
@@ -105,15 +95,77 @@
 </p></aside>
 
 </div>
+<aside class="story"><h4>Stessa mappa, due cariche</h4><p>Nina e Amir spostano due cariche uguali in modulo, una positiva e una negativa, da A a B. Il campo uniforme punta a destra e B è a destra di A. In quel verso il potenziale scende per entrambe: ΔV = −EΔx. Se vale −60 V, con +2 μC si ottiene ΔU = −0,12 mJ e con −2 μC si ottiene ΔU = +0,12 mJ. In entrambi i casi si calcola finale meno iniziale. Il segno di q₀ cambia il segno di ΔU, mentre i due punti fissano ΔV.</p></aside><section class="comic-demo screen"><h4>Due cariche litigano con la stessa mappa</h4><div class="comic-demo-grid"><figure><div class="comic-stage" aria-hidden="true"><span class="comic-arrow">E → · F →</span><span class="comic-track"></span><span class="comic-piece ">+</span><span class="comic-end">B · 20 V</span></div><figcaption><strong>Carica +2 μC.</strong> «Da 80 V a 20 V vado nel verso della forza. La mia energia potenziale cala di 0,12 mJ.»</figcaption></figure>
+<figure><div class="comic-stage" aria-hidden="true"><span class="comic-arrow">E → · F ←</span><span class="comic-track"></span><span class="comic-piece negative">−</span><span class="comic-end">B · 20 V</span></div><figcaption><strong>Carica −2 μC.</strong> «Mi spostano sugli stessi punti contro la forza. La mia energia potenziale sale di 0,12 mJ.»</figcaption></figure></div><button hidden type="button" data-play="Sposta entrambe da A a B">Sposta entrambe da A a B</button><output aria-live="polite" data-result="Per entrambe ΔV = 20 − 80 = −60 V. Con ΔU = q₀ΔV, i segni di ΔU sono opposti."></output></section><div class="motion-lab screen" data-motion-lab="discesa-cariche"></div><div class="example">
+<h3>Esempio svolto</h3>
+<p>A 0,20 m da +3,0 nC e a 0,30 m da −6,0 nC si trova P. Calcola V(P).</p>
+<ol>
+<li>V₁ ≈ +135 V, V₂ ≈ −180 V.</li>
+<li>V(P) ≈ −45 V rispetto all’infinito.</li>
+<li>Se porti lentamente +2,0 nC dall’infinito a P, ΔU = qV(P) ≈ −9,0 × 10⁻⁸ J e il campo compie lavoro positivo.</li>
+</ol>
+</div><div data-fumetto="equipotenziali"></div><details class="screen laboratorio"><summary>Laboratorio facoltativo · fai una previsione e provala</summary><div class="question">
+<h3>Prima di usare il modello</h3>
+<p>Su una mappa quotata, camminare lungo una curva di livello è un po’ come muovere una carica su un’equipotenziale. Che cosa rimane costante? Quali frecce disegneresti sulla mappa?</p><label class="screen">Al centro fra due sorgenti opposte dello stesso modulo prevedi separatamente il segno di V e il verso di E.<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
+</div>
+<h3>Metti alla prova le idee</h3>
+<div class="lab screen" data-lab="potenziale">
+<h4>Cartografia dei volt</h4>
+<p>Confronta il dipolo con due cariche positive. Leggi V ed E nel punto P. Sposta P lungo l’asse verticale passante per il centro nel caso del dipolo. Che cosa succede a V? Osserva le frecce rispetto alle curve.</p>
+<form><label>Sorgenti <select name="sorgenti"><option value="dipole">Dipolo (+, −)</option><option value="equal">Due positive (+, +)</option><option value="one">Una positiva (+)</option><option value="oneNeg">Una negativa (−)</option><option value="uniform">Campo uniforme (piastre)</option></select></label><label>Ascissa di P (m) <input name="x" type="range" min="-1.2" max="1.2" step="0.05" value="0"> <span class="range-value" aria-hidden="true">0</span></label><label>Ordinata di P (m) <input name="y" type="range" min="-0.55" max="0.55" step="0.05" value="0.25"> <span class="range-value" aria-hidden="true">0.25</span></label><button type="reset">Ripristina valori</button>
+</form><svg viewBox="0 0 660 300" role="img" aria-label="Curve equipotenziali e vettori di campo"></svg><output aria-live="polite"></output>
+<p class="book">Curve a potenziale negativo tratteggiate in blu, positive in rosso/arancio, curva a zero più spessa, con etichette in volt. I vettori del campo sono in verde, la freccia più spessa indica E in P e il punto A permette di leggere ΔV(A→P).</p><noscript>Per interagire con il modello abilita JavaScript.</noscript>
+</div>
+</details>
+<h3 id="guidato-4">Esercizio guidato</h3><article class="task"><h4>Primo tentativo</h4><p>A e B sono sulla curva a 40 V. Il punto C è sulla curva a 20 V. Calcola il lavoro del campo su q₀ = +2,0 nC da A a B e da B a C.</p>
+<label class="screen">Il tuo svolgimento<textarea rows="3"></textarea></label>
+<span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
+<details class="hint"><summary>Aiuto 1</summary><p>Calcola finale meno iniziale in ciascuno spostamento.</p></details><details class="hint"><summary>Aiuto 2</summary><p>Usa sempre L<sub>AB</sub> = −q₀ΔV.</p></details><details class="solution"><summary>Controlla lo svolgimento</summary><p>Da A a B, ΔV = 0 e L = 0. Da B a C, ΔV = −20 V e L = +4,0 × 10⁻⁸ J.</p></details></article>
 <section class="book-bank" id="libro-4">
 <div class="section-heading">
 <div>
 <p class="kicker">Cutnell · Zanichelli</p>
-<h3>Autonomia in classe e compiti sul libro</h3>
+<h3>Autonomia in classe</h3>
 </div>
 </div>
-<p class="screen">Apri la pagina indicata per leggere dati e figure. Quelli segnati Aula e Casa fanno parte della rotta. Gli altri servono per recuperare o allenarti.</p>
+<p class="screen">Apri la pagina indicata per leggere dati e figure. Inizia dall’esercizio segnato Aula. Usa i suggerimenti dopo un primo tentativo. I compiti sono in fondo alla lezione.</p>
 <div class="book-grid">
+<article id="libro-18-57" class="task book-task is-allenamento">
+<header class="book-heading"><span class="book-level allenamento">Allenamento</span>
+<div>
+<h4>Ricavare il segno della carica</h4>
+<p class="book"><a target="_blank" rel="noopener" href="immagini/74.png">Cap. 18 · p. 74, n. 57</a>
+</p>
+</div>
+</header>
+<p>Ricava la carica usando lavoro e potenziale iniziale meno finale.</p>
+<details class="hint">
+<summary>Apri un suggerimento</summary>
+<p>Isola q₀ in L = q₀(V iniziale − V finale).</p>
+</details>
+<details class="solution">
+<summary>Verifica lo svolgimento</summary>
+<p>q₀ = (2,70 × 10⁻³ J)/(50,0 V) = +5,40 × 10⁻⁵ C.</p>
+</details>
+</article>
+<article id="libro-18-17" class="task book-task is-sfida">
+<header class="book-heading"><span class="book-level sfida">Sfida</span>
+<div>
+<h4>Un elettrone fra suolo e nube</h4>
+<p class="book"><a target="_blank" rel="noopener" href="immagini/67.png">Cap. 18 · p. 67, n. 17</a>
+</p>
+</div>
+</header>
+<p>Calcola la variazione di U dal terreno alla nube.</p>
+<details class="hint">
+<summary>Apri un suggerimento</summary>
+<p>La nube è il punto finale. Inserisci q₀ = −e.</p>
+</details>
+<details class="solution">
+<summary>Verifica lo svolgimento</summary>
+<p>ΔV = +1,3 × 10⁸ V. ΔU = (−1,60 × 10⁻¹⁹ C)(1,3 × 10⁸ V) ≈ −2,1 × 10⁻¹¹ J.</p>
+</details>
+</article>
 <article id="libro-18-26" class="task book-task is-aula">
 <header class="book-heading"><span class="book-level aula">Aula</span>
 <div>
@@ -132,24 +184,7 @@
 <p>q = V₁r₁/k = (100 V)(2,7 m)/k ≈ +3,0 × 10⁻⁸ C. A 50 V il raggio raddoppia a 5,4 m. La distanza radiale fra le due superfici è 2,7 m.</p>
 </details><label class="screen">Spazio per il ragionamento<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
 </article>
-<article id="libro-18-32" class="task book-task is-casa">
-<header class="book-heading"><span class="book-level casa">Casa</span>
-<div>
-<h4>Mappa dei volt tra armature</h4>
-<p class="book"><a target="_blank" rel="noopener" href="immagini/69.png">Cap. 18 · p. 69, n. 32</a>
-</p>
-</div>
-</header>
-<p>Svolgi tutti e tre i punti del grafico: E, lavoro da A a B e distanza tra le piastre.</p>
-<details class="hint">
-<summary>Apri un suggerimento</summary>
-<p>Tra A e B usa il salto di 2,0 V e la distanza di 2,0 mm.</p>
-</details>
-<details class="solution">
-<summary>Verifica lo svolgimento</summary>
-<p>E = (2,0 V)/(2,0 × 10⁻³ m) = 1,0 × 10³ V/m. L = (1,5 × 10⁻⁹ C)(8,0 − 6,0)V = +3,0 × 10⁻⁹ J. d = (12 V)/E = 1,2 cm.</p>
-</details><label class="screen">Spazio per il ragionamento<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
-</article>
+
 <article id="libro-18-15" class="task book-task is-recupero">
 <header class="book-heading"><span class="book-level recupero">Recupero</span>
 <div>
@@ -277,22 +312,7 @@
 <p>ΔV = −60 V, ΔU = +1,2 × 10⁻⁴ J, L = −1,2 × 10⁻⁴ J.</p>
 </details>
 </article>
-<article class="task">
-<h4>D2 · A casa</h4>
-<p>Due cariche −5,0 nC e +5,0 nC distano 0,40 m. Calcola V ed E nel punto medio. Indica il verso di E.</p><label class="screen">Il tuo svolgimento<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
-<details class="hint">
-<summary>Aiuto 1 · Da dove partire</summary>
-<p>I contributi a V sono uguali e opposti. Per E disegna due frecce.</p>
-</details>
-<details class="hint">
-<summary>Aiuto 2 · Passaggio successivo</summary>
-<p>Entrambe le frecce puntano dalla positiva verso la negativa.</p>
-</details>
-<details class="solution">
-<summary>Controlla la soluzione</summary>
-<p>V = 0 rispetto all’infinito. E ≈ 2(8,99 × 10⁹)(5,0 × 10⁻⁹)/(0,20)² = 2,25 × 10³ N/C verso la negativa.</p>
-</details>
-</article>
+
 <article class="task">
 <h4>D3 · Sfida</h4>
 <p>Due sorgenti positive identiche da +4,0 nC distano 0,50 m. Calcola V ed E nel punto medio. Confronta con D2 e spiega perché nessuna delle due condizioni V = 0 ed E = 0 implica l’altra.</p><label class="screen">Il tuo svolgimento<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
@@ -325,19 +345,60 @@
 <p>ΔV = 0 e L = 0. Dove E è non nullo, è perpendicolare alla curva e punta verso valori minori.</p>
 </details>
 </article>
-<details class="screen laboratorio"><summary>Laboratorio facoltativo · fai una previsione e provala</summary><div class="question">
-<h3>Prima di usare il modello</h3>
-<p>Su una mappa quotata, camminare lungo una curva di livello è un po’ come muovere una carica su un’equipotenziale. Che cosa rimane costante? Quali frecce disegneresti sulla mappa?</p><label class="screen">Al centro fra due sorgenti opposte dello stesso modulo prevedi separatamente il segno di V e il verso di E.<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
+<section class="book-bank" id="casa-4"><h3>A casa</h3><p class="screen">Ripassa la spiegazione, svolgi la consegna e controlla i passaggi con la soluzione.</p><div class="book-grid">
+<article id="libro-18-16" class="task book-task is-allenamento">
+<header class="book-heading"><span class="book-level allenamento">Allenamento</span>
+<div>
+<h4>Uno ione attraversa la membrana</h4>
+<p class="book"><a target="_blank" rel="noopener" href="immagini/67.png">Cap. 18 · p. 67, n. 16</a>
+</p>
 </div>
-<h3>Metti alla prova le idee</h3>
-<div class="lab screen" data-lab="potenziale">
-<h4>Cartografia dei volt</h4>
-<p>Confronta il dipolo con due cariche positive. Leggi V ed E nel punto P. Sposta P lungo l’asse verticale passante per il centro nel caso del dipolo. Che cosa succede a V? Osserva le frecce rispetto alle curve.</p>
-<form><label>Sorgenti <select name="sorgenti"><option value="dipole">Dipolo (+, −)</option><option value="equal">Due positive (+, +)</option><option value="one">Una positiva (+)</option><option value="oneNeg">Una negativa (−)</option><option value="uniform">Campo uniforme (piastre)</option></select></label><label>Ascissa di P (m) <input name="x" type="range" min="-1.2" max="1.2" step="0.05" value="0"> <span class="range-value" aria-hidden="true">0</span></label><label>Ordinata di P (m) <input name="y" type="range" min="-0.55" max="0.55" step="0.05" value="0.25"> <span class="range-value" aria-hidden="true">0.25</span></label><button type="reset">Ripristina valori</button>
-</form><svg viewBox="0 0 660 300" role="img" aria-label="Curve equipotenziali e vettori di campo"></svg><output aria-live="polite"></output>
-<p class="book">Curve a potenziale negativo tratteggiate in blu, positive in rosso/arancio, curva a zero più spessa, con etichette in volt. I vettori del campo sono in verde, la freccia più spessa indica E in P e il punto A permette di leggere ΔV(A→P).</p><noscript>Per interagire con il modello abilita JavaScript.</noscript>
+</header>
+<p>Calcola il lavoro del campo su uno ione sodio dall’esterno all’interno.</p>
+<details class="hint">
+<summary>Apri un suggerimento</summary>
+<p>Nella formula del lavoro metti per primo il potenziale esterno, che è quello iniziale.</p>
+</details>
+<details class="solution">
+<summary>Verifica lo svolgimento</summary>
+<p>L = e(V est − V int) = (1,60 × 10⁻¹⁹ C)(0,070 V) = +1,12 × 10⁻²⁰ J.</p>
+</details><label class="screen">Spazio per il ragionamento<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
+</article>
+<article id="libro-18-32" class="task book-task is-casa">
+<header class="book-heading"><span class="book-level casa">Casa</span>
+<div>
+<h4>Mappa dei volt tra armature</h4>
+<p class="book"><a target="_blank" rel="noopener" href="immagini/69.png">Cap. 18 · p. 69, n. 32</a>
+</p>
 </div>
-</details></section><nav class="page-sequence" aria-label="Progressione delle lezioni"><a class="pill-link" href="lezione-3.html">← Lezione 3</a><a class="pill-link" href="lezione-5.html">Lezione 5 →</a></nav>
+</header>
+<p>Svolgi tutti e tre i punti del grafico: E, lavoro da A a B e distanza tra le piastre.</p>
+<details class="hint">
+<summary>Apri un suggerimento</summary>
+<p>Tra A e B usa il salto di 2,0 V e la distanza di 2,0 mm.</p>
+</details>
+<details class="solution">
+<summary>Verifica lo svolgimento</summary>
+<p>E = (2,0 V)/(2,0 × 10⁻³ m) = 1,0 × 10³ V/m. L = (1,5 × 10⁻⁹ C)(8,0 − 6,0)V = +3,0 × 10⁻⁹ J. d = (12 V)/E = 1,2 cm.</p>
+</details><label class="screen">Spazio per il ragionamento<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
+</article>
+<article class="task">
+<h4>D2 · A casa</h4>
+<p>Due cariche −5,0 nC e +5,0 nC distano 0,40 m. Calcola V ed E nel punto medio. Indica il verso di E.</p><label class="screen">Il tuo svolgimento<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
+<details class="hint">
+<summary>Aiuto 1 · Da dove partire</summary>
+<p>I contributi a V sono uguali e opposti. Per E disegna due frecce.</p>
+</details>
+<details class="hint">
+<summary>Aiuto 2 · Passaggio successivo</summary>
+<p>Entrambe le frecce puntano dalla positiva verso la negativa.</p>
+</details>
+<details class="solution">
+<summary>Controlla la soluzione</summary>
+<p>V = 0 rispetto all’infinito. E ≈ 2(8,99 × 10⁹)(5,0 × 10⁻⁹)/(0,20)² = 2,25 × 10³ N/C verso la negativa.</p>
+</details>
+</article>
+</div></section></section><nav class="page-sequence" aria-label="Progressione delle lezioni"><a class="pill-link" href="lezione-3.html">← Lezione 3</a><a class="pill-link" href="lezione-5.html">Lezione 5 →</a></nav>
 </main>
 </body>
 </html>

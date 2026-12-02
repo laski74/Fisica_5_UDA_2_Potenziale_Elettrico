@@ -16,7 +16,7 @@
 </header>
 <div class="dock">
 <div class="wrap">
-<nav class="nav" aria-label="Indice dell’UDA"><a href="index.html">La rotta</a><a href="lezione-1.html">L1</a><a href="lezione-2.html" aria-current="page">L2</a><a href="lezione-3.html">L3</a><a href="lezione-4.html">L4</a><a href="lezione-5.html">L5</a><a href="lezione-6.html">L6</a><a href="esercizi.html">Esercizi</a><a href="mappa.html">Mappa</a><a href="formule.html">Formule</a><a href="facoltativi.html">Facoltativi</a><a href="flashcard.html">Flashcard</a><a href="allenamento.html">Allenamento</a><a href="autoverifica.html">Autoverifica</a></nav>
+<nav class="nav" aria-label="Indice dell’UDA"><a href="index.html">La rotta</a><a href="prerequisiti.html">Prerequisiti</a><a href="lezione-1.html">L1</a><a href="lezione-2.html" aria-current="page">L2</a><a href="lezione-3.html">L3</a><a href="lezione-4.html">L4</a><a href="lezione-5.html">L5</a><a href="lezione-6.html">L6</a><a href="esercizi.html">Esercizi</a><a href="mappa.html">Mappa</a><a href="formule.html">Formule</a><a href="facoltativi.html">Facoltativi</a><a href="flashcard.html">Flashcard</a><a href="allenamento.html">Allenamento</a><a href="autoverifica.html">Autoverifica</a></nav>
 <div class="tools"><label>Classe <select id="classe"><option>5CLL</option><option>5DSU</option></select></label><button id="dsa" type="button" aria-pressed="false">DSA/BES</button><button type="button" data-details="hint" data-label="aiuti">Apri aiuti</button><button type="button" data-details="solution" data-label="soluzioni">Apri soluzioni</button><button id="dark" type="button" aria-pressed="false">Tema DARK</button><button id="print" type="button">Stampa la lezione</button><a href="consegne.html">Tutte le consegne</a>
 </div>
 </div>
@@ -28,19 +28,9 @@
 <header class="lesson-heading"><p class="kicker">Lezione 2</p>
 <h2>Il campo attraversa la scatola?</h2>
 <p class="goal">Campo, sovrapposizione, linee, flusso e Gauss · Sommare vettori di campo e distinguere il campo locale dal flusso netto.</p></header>
+<nav class="screen page-sequence" aria-label="Fasi della lezione"><a href="#teoria-2">Spiegazione</a><a href="#guidato-2">Esercizio guidato</a><a href="#libro-2">Autonomia</a><a href="#casa-2">A casa</a></nav>
 <div class="screen">
-<p class="recall"><strong>Domande e correzione · 8′</strong> Correggi il lavoro del campo e controlla come hai usato il segno di q.</p><h3 id="teoria-2">Definizioni da scrivere</h3><dl class="dettato"><dt>Sovrapposizione</dt><dd>Il campo risultante in un punto è la somma vettoriale dei campi prodotti dalle singole sorgenti.</dd><dt>Flusso</dt><dd>Per un campo uniforme su una superficie piana, Φ<sub>S</sub>(E) = EA cos φ. Si legge «campo per area per coseno dell’angolo con la normale alla superficie». Per una superficie chiusa si sceglie la normale uscente e si sommano i contributi.</dd><dt>Teorema di Gauss</dt><dd>Il flusso elettrico totale attraverso una superficie chiusa è Φ<sub>S</sub>(E) = Q/ε₀, «carica netta interna divisa per permittività del vuoto». L’unità del flusso è N·m²/C.</dd></dl><div class="example">
-<h3>Esempio svolto</h3>
-<p>Una superficie chiusa racchiude +3 nC e −1 nC. Fuori c’è +8 nC. Trova il flusso netto.</p>
-<ol>
-<li>Somma le cariche interne: +2 nC.</li>
-<li>Dividi per ε₀ = 8,85 × 10⁻¹² C²/(N·m²). Ottieni +2,26 × 10² N·m²/C.</li>
-<li>La carica esterna modifica E sulla superficie. Il flusso netto resta lo stesso.</li>
-</ol>
-</div></div><h3 id="guidato-2">Esercizio guidato</h3><article class="task"><h4>Primo tentativo</h4><p>Una scatola chiusa contiene +5,0 nC e −2,0 nC. Una carica +5,0 nC è all’esterno. Trova il flusso totale. Il campo può essere nullo in ogni punto della superficie? Motiva.</p>
-<label class="screen">Il tuo svolgimento<textarea rows="3"></textarea></label>
-<span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
-<details class="hint"><summary>Aiuto 1</summary><p>Cerchia le sole cariche interne.</p></details><details class="hint"><summary>Aiuto 2</summary><p>Somma le cariche interne con il segno e dividi per ε₀.</p></details><details class="solution"><summary>Controlla lo svolgimento</summary><p>Q = +3,0 nC. Φ<sub>S</sub>(E) ≈ +3,39 × 10² N·m²/C. Il flusso è non nullo, quindi E deve essere non nullo almeno in qualche punto della superficie. La carica esterna può alterare E senza cambiare il flusso totale.</p></details></article><div data-fumetto="gauss"></div><div class="screen"><h3>Teoria e figure del manuale</h3>
+<p class="recall"><strong>Ripasso del capitolo 17</strong> Ripasso del cap. 17. Ricorda che E indica la forza per unità di carica di prova positiva. Per riprendere la sequenza del cap. 18 vai da L1 a L3.</p><h3 id="teoria-2">Spiegazione frontale</h3><dl class="dettato"><dt>Sovrapposizione</dt><dd>Il campo risultante in un punto è la somma vettoriale dei campi prodotti dalle singole sorgenti.</dd><dt>Flusso</dt><dd>Per un campo uniforme su una superficie piana, Φ<sub>S</sub>(E) = EA cos φ. Si legge «campo per area per coseno dell’angolo con la normale alla superficie». Per una superficie chiusa si sceglie la normale uscente e si sommano i contributi.</dd><dt>Teorema di Gauss</dt><dd>Il flusso elettrico totale attraverso una superficie chiusa è Φ<sub>S</sub>(E) = Q/ε₀, «carica netta interna divisa per permittività del vuoto». L’unità del flusso è N·m²/C.</dd></dl></div><div class="screen"><h3>Teoria e figure del manuale</h3>
 <p class="book lesson-theory"><b>Teoria nel Cutnell</b><span class="theory-main">Cap. 17 · pp. 11–14 campo e sovrapposizione; pp. 15–18 linee di campo; pp. 19–22 flusso e teorema di Gauss.</span>
 </p>
 <div class="theory-expanded">
@@ -88,14 +78,39 @@
 </p></aside>
 
 </div>
+<div class="example">
+<h3>Esempio svolto</h3>
+<p>Una superficie chiusa racchiude +3 nC e −1 nC. Fuori c’è +8 nC. Trova il flusso netto.</p>
+<ol>
+<li>Somma le cariche interne: +2 nC.</li>
+<li>Dividi per ε₀ = 8,85 × 10⁻¹² C²/(N·m²). Ottieni +2,26 × 10² N·m²/C.</li>
+<li>La carica esterna modifica E sulla superficie. Il flusso netto resta lo stesso.</li>
+</ol>
+</div><div data-fumetto="gauss"></div><details class="screen laboratorio"><summary>Laboratorio facoltativo · fai una previsione e provala</summary><div class="question">
+<h3>Prima di usare il modello</h3>
+<p>Immagina una scatola trasparente in un campo elettrico. Entrano tante linee quante ne escono. Puoi concludere che nella scatola il campo è nullo?</p><label class="screen">Disegna che cosa succede alle frecce quando togli la carica interna e lasci una sorgente all’esterno. Prevedi campo e flusso separatamente.<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
+</div>
+<h3>Metti alla prova le idee</h3>
+<div class="lab screen" data-lab="campo">
+<h4>La dogana delle frecce</h4>
+<p>Seleziona le configurazioni di cariche, cambia il raggio della sezione della superficie sferica e osserva il campo nel punto P. Prova il caso «solo esterna» e quello con due cariche opposte interne. Controlla se flusso netto zero implica E = 0.</p>
+<form><label>Sorgenti <select name="sorgenti"><option value="mix">Positiva interna e negativa esterna</option><option value="outside">Solo esterna</option><option value="dipole">Due opposte, simmetriche</option><option value="equal">Due positive, simmetriche</option><option value="one">Una positiva centrale</option></select></label><label>Raggio della sfera (m) <input name="r" type="range" min="0.26" max="0.7" step="0.02" value="0.52"> <span class="range-value" aria-hidden="true">0.52</span></label><label>Ascissa di P (m) <input name="x" type="range" min="-1.25" max="1.25" step="0.05" value="0.25"> <span class="range-value" aria-hidden="true">0.25</span></label><button type="reset">Ripristina valori</button>
+</form><svg viewBox="0 0 660 300" role="img" aria-label="Linee di campo e sezione di una superficie gaussiana"></svg><output aria-live="polite"></output>
+<p class="book">La circonferenza tratteggiata è una sezione di una superficie sferica chiusa. Le curve mostrano alcune linee di campo. La freccia più spessa rappresenta E in P. P ha ordinata fissa di 0,20 m.</p><noscript>Per interagire con il modello abilita JavaScript.</noscript>
+</div>
+</details>
+<h3 id="guidato-2">Esercizio guidato</h3><article class="task"><h4>Primo tentativo</h4><p>Una scatola chiusa contiene +5,0 nC e −2,0 nC. Una carica +5,0 nC è all’esterno. Trova il flusso totale. Il campo può essere nullo in ogni punto della superficie? Motiva.</p>
+<label class="screen">Il tuo svolgimento<textarea rows="3"></textarea></label>
+<span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
+<details class="hint"><summary>Aiuto 1</summary><p>Cerchia le sole cariche interne.</p></details><details class="hint"><summary>Aiuto 2</summary><p>Somma le cariche interne con il segno e dividi per ε₀.</p></details><details class="solution"><summary>Controlla lo svolgimento</summary><p>Q = +3,0 nC. Φ<sub>S</sub>(E) ≈ +3,39 × 10² N·m²/C. Il flusso è non nullo, quindi E deve essere non nullo almeno in qualche punto della superficie. La carica esterna può alterare E senza cambiare il flusso totale.</p></details></article>
 <section class="book-bank" id="libro-2">
 <div class="section-heading">
 <div>
 <p class="kicker">Cutnell · Zanichelli</p>
-<h3>Autonomia in classe e compiti sul libro</h3>
+<h3>Autonomia in classe</h3>
 </div>
 </div>
-<p class="screen">Apri la pagina indicata per leggere dati e figure. Quelli segnati Aula e Casa fanno parte della rotta. Gli altri servono per recuperare o allenarti.</p>
+<p class="screen">Apri la pagina indicata per leggere dati e figure. Inizia dall’esercizio segnato Aula. Usa i suggerimenti dopo un primo tentativo. I compiti sono in fondo alla lezione.</p>
 <div class="book-grid">
 <article id="libro-17-38" class="task book-task is-aula">
 <header class="book-heading"><span class="book-level aula">Aula</span>
@@ -115,24 +130,7 @@
 <p>A = 0,16 × 0,38 m², cos φ = 1. Φ massimo = 580 × 0,16 × 0,38 ≈ 35 N·m²/C. Il piano è perpendicolare al campo.</p>
 </details><label class="screen">Spazio per il ragionamento<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
 </article>
-<article id="libro-17-40" class="task book-task is-casa">
-<header class="book-heading"><span class="book-level casa">Casa</span>
-<div>
-<h4>Sei facce, una carica interna</h4>
-<p class="book"><a target="_blank" rel="noopener" href="immagini/cap17-36-37.png">Cap. 17 · p. 36, n. 40</a>
-</p>
-</div>
-</header>
-<p>Determina Q dal flusso delle sei facce.</p>
-<details class="hint">
-<summary>Apri un suggerimento</summary>
-<p>Somma i flussi conservando tutti i segni.</p>
-</details>
-<details class="solution">
-<summary>Verifica lo svolgimento</summary>
-<p>Φ totale = 1500 + 2200 + 4600 − 1800 − 3500 − 5400 = −2400 N·m²/C. Q = ε₀Φ ≈ −2,1 × 10⁻⁸ C.</p>
-</details><label class="screen">Spazio per il ragionamento<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
-</article>
+
 <article id="libro-17-41" class="task book-task is-recupero">
 <header class="book-heading"><span class="book-level recupero">Recupero</span>
 <div>
@@ -206,22 +204,7 @@
 <p>I contributi puntano entrambi a destra. Ciascuno vale circa 400 N/C. E risultante ≈ 800 N/C verso destra.</p>
 </details>
 </article>
-<article class="task">
-<h4>B2 · A casa</h4>
-<p>Una superficie piana di area 0,020 m² è in E = 600 N/C. La normale forma 60° con E. Calcola Φ. Poi considera un cubo completamente immerso nello stesso campo uniforme, privo di carica interna. Qual è il suo flusso netto?</p><label class="screen">Il tuo svolgimento<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
-<details class="hint">
-<summary>Aiuto 1 · Da dove partire</summary>
-<p>Nella formula l’angolo è con la normale.</p>
-</details>
-<details class="hint">
-<summary>Aiuto 2 · Passaggio successivo</summary>
-<p>Per il cubo usa Gauss oppure confronta le facce opposte.</p>
-</details>
-<details class="solution">
-<summary>Controlla la soluzione</summary>
-<p>Per il piano Φ<sub>S</sub>(E) = 600 × 0,020 × 0,50 = +6,0 N·m²/C. Per il cubo Φ<sub>S</sub>(E) = 0 con campo non nullo.</p>
-</details>
-</article>
+
 <article class="task">
 <h4>B3 · Sfida</h4>
 <p>Due sorgenti producono in P i contributi Eₓ = +300 N/C ed Eᵧ = −400 N/C, ciascuno lungo l’asse indicato. Trova modulo e direzione. Poi spiega perché la stessa procedura di addizione con Pitagora sarebbe sbagliata per i flussi associati a due cariche interne.</p><label class="screen">Il tuo svolgimento<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
@@ -254,19 +237,42 @@
 <p>Sì, il campo locale può essere diverso da zero. Il flusso netto è zero.</p>
 </details>
 </article>
-<details class="screen laboratorio"><summary>Laboratorio facoltativo · fai una previsione e provala</summary><div class="question">
-<h3>Prima di usare il modello</h3>
-<p>Immagina una scatola trasparente in un campo elettrico. Entrano tante linee quante ne escono. Puoi concludere che nella scatola il campo è nullo?</p><label class="screen">Disegna che cosa succede alle frecce quando togli la carica interna e lasci una sorgente all’esterno. Prevedi campo e flusso separatamente.<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
+<section class="book-bank" id="casa-2"><h3>A casa</h3><p class="screen">Ripassa la spiegazione, svolgi la consegna e controlla i passaggi con la soluzione.</p><div class="book-grid">
+<article id="libro-17-40" class="task book-task is-casa">
+<header class="book-heading"><span class="book-level casa">Casa</span>
+<div>
+<h4>Sei facce, una carica interna</h4>
+<p class="book"><a target="_blank" rel="noopener" href="immagini/cap17-36-37.png">Cap. 17 · p. 36, n. 40</a>
+</p>
 </div>
-<h3>Metti alla prova le idee</h3>
-<div class="lab screen" data-lab="campo">
-<h4>La dogana delle frecce</h4>
-<p>Seleziona le configurazioni di cariche, cambia il raggio della sezione della superficie sferica e osserva il campo nel punto P. Prova il caso «solo esterna» e quello con due cariche opposte interne. Controlla se flusso netto zero implica E = 0.</p>
-<form><label>Sorgenti <select name="sorgenti"><option value="mix">Positiva interna e negativa esterna</option><option value="outside">Solo esterna</option><option value="dipole">Due opposte, simmetriche</option><option value="equal">Due positive, simmetriche</option><option value="one">Una positiva centrale</option></select></label><label>Raggio della sfera (m) <input name="r" type="range" min="0.26" max="0.7" step="0.02" value="0.52"> <span class="range-value" aria-hidden="true">0.52</span></label><label>Ascissa di P (m) <input name="x" type="range" min="-1.25" max="1.25" step="0.05" value="0.25"> <span class="range-value" aria-hidden="true">0.25</span></label><button type="reset">Ripristina valori</button>
-</form><svg viewBox="0 0 660 300" role="img" aria-label="Linee di campo e sezione di una superficie gaussiana"></svg><output aria-live="polite"></output>
-<p class="book">La circonferenza tratteggiata è una sezione di una superficie sferica chiusa. Le curve mostrano alcune linee di campo. La freccia più spessa rappresenta E in P. P ha ordinata fissa di 0,20 m.</p><noscript>Per interagire con il modello abilita JavaScript.</noscript>
-</div>
-</details></section><nav class="page-sequence" aria-label="Progressione delle lezioni"><a class="pill-link" href="lezione-1.html">← Lezione 1</a><a class="pill-link" href="lezione-3.html">Lezione 3 →</a></nav>
+</header>
+<p>Determina Q dal flusso delle sei facce.</p>
+<details class="hint">
+<summary>Apri un suggerimento</summary>
+<p>Somma i flussi conservando tutti i segni.</p>
+</details>
+<details class="solution">
+<summary>Verifica lo svolgimento</summary>
+<p>Φ totale = 1500 + 2200 + 4600 − 1800 − 3500 − 5400 = −2400 N·m²/C. Q = ε₀Φ ≈ −2,1 × 10⁻⁸ C.</p>
+</details><label class="screen">Spazio per il ragionamento<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
+</article>
+<article class="task">
+<h4>B2 · A casa</h4>
+<p>Una superficie piana di area 0,020 m² è in E = 600 N/C. La normale forma 60° con E. Calcola Φ. Poi considera un cubo completamente immerso nello stesso campo uniforme, privo di carica interna. Qual è il suo flusso netto?</p><label class="screen">Il tuo svolgimento<textarea rows="2"></textarea></label><span class="print-line" aria-hidden="true"></span><span class="print-line" aria-hidden="true"></span>
+<details class="hint">
+<summary>Aiuto 1 · Da dove partire</summary>
+<p>Nella formula l’angolo è con la normale.</p>
+</details>
+<details class="hint">
+<summary>Aiuto 2 · Passaggio successivo</summary>
+<p>Per il cubo usa Gauss oppure confronta le facce opposte.</p>
+</details>
+<details class="solution">
+<summary>Controlla la soluzione</summary>
+<p>Per il piano Φ<sub>S</sub>(E) = 600 × 0,020 × 0,50 = +6,0 N·m²/C. Per il cubo Φ<sub>S</sub>(E) = 0 con campo non nullo.</p>
+</details>
+</article>
+</div></section></section><nav class="page-sequence" aria-label="Progressione delle lezioni"><a class="pill-link" href="lezione-1.html">← Lezione 1</a><a class="pill-link" href="lezione-3.html">Lezione 3 →</a></nav>
 </main>
 </body>
 </html>

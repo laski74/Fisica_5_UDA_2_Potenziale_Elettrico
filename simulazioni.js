@@ -136,7 +136,7 @@
       const bx = 130 + dx * 850;
       const straight = choose(form, 'via') === 'diretto';
       const path = straight ? 'M130 195L' + bx + ' 111' : 'M130 195H' + bx + 'V111';
-      const dV = -field * dx, work = q * 1e-6 * field * dx;
+      const work = q * 1e-6 * field * dx;
 
       // Current animated position along chosen path (t in [0, 1])
       let cx, cy, partialWork;
@@ -179,7 +179,7 @@
           '<circle cx="' + bx + '" cy="111" r="6" fill="var(--ink)"/>' + text(111, 225, 'A') + text(bx + 12, 109, 'B') +
           fArrow + fLabel + charge(cx, cy, q, 14) +
           text(40, 284, 'Δx = ' + format(dx) + ' m · Δy = ' + format(dy) + ' m · L parziale = ' + format(partialWork * 1000) + ' mJ'),
-        result: 'q₀ = ' + format(q) + ' μC · L da A a B = ' + format(work * 1000) + ' mJ · ΔU = ' + format(-work * 1000) + ' mJ · ΔV = ' + format(dV) + ' V. ' + pause
+        result: 'q₀ = ' + format(q) + ' μC · L da A a B = ' + format(work * 1000) + ' mJ · ΔU = ' + format(-work * 1000) + ' mJ. ' + pause
       };
     },
 

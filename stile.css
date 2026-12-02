@@ -481,3 +481,125 @@ body.dsa-mode .dsa-verbal { display:block; }
 .is-dimmed { opacity:.22!important; }
 .concept-node.is-highlighted rect { stroke:var(--amber)!important; stroke-width:3.2!important; }
 
+/* Tavole e vignette dell’unità */
+.student.study-edition {
+  --comic-ink: #29204f;
+  --comic-paper: #fffaf1;
+  --comic-pop: #ffce68;
+  --comic-blue: #def2ff;
+  --comic-pink: #ffe3ec;
+}
+.student.study-edition.dark {
+  --comic-ink: #e9deff;
+  --comic-paper: #221e33;
+  --comic-pop: #f8cb74;
+  --comic-blue: #172f49;
+  --comic-pink: #482737;
+}
+@media screen {
+  .student.study-edition .hero {
+    background: radial-gradient(circle, #ffffff24 1px, transparent 1.5px) 0 0 / 11px 11px,
+                linear-gradient(115deg, #2e2358, #4b327b 60%, #55345c);
+  }
+  .student.study-edition .lesson-heading, .prerequisiti > .sheet > .goal {
+    border-left: .4rem solid var(--comic-pop);
+    padding-left: 1rem;
+  }
+  .student.study-edition .dettato {
+    border: 2px solid var(--comic-ink);
+    box-shadow: .24rem .24rem 0 var(--comic-ink);
+    background: var(--comic-paper);
+  }
+  .student.study-edition .equation-tile { background: var(--comic-blue); }
+  .student.study-edition .nav a[aria-current="page"] {
+    background: var(--comic-pop);
+    color: #29204f;
+    box-shadow: 0 2px 0 #29204f;
+  }
+  .student.study-edition .fumetto {
+    border: 2px solid var(--comic-ink);
+    background: var(--comic-blue);
+    box-shadow: .25rem .25rem 0 var(--comic-ink);
+  }
+}
+.comic-demo {
+  margin: 1.4rem 0;
+  padding: clamp(.85rem, 3vw, 1.4rem);
+  border: 2px solid var(--comic-ink);
+  border-radius: 1rem;
+  background: var(--comic-paper);
+  box-shadow: .3rem .3rem 0 var(--comic-ink);
+}
+.comic-demo h3, .comic-demo h4 { margin-top: 0; color: var(--comic-ink); }
+.comic-demo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: .75rem;
+}
+.comic-demo figure {
+  margin: 0;
+  border: 2px solid var(--comic-ink);
+  border-radius: .65rem;
+  overflow: hidden;
+  background: var(--comic-blue);
+}
+.comic-demo figure:nth-child(even) { background: var(--comic-pink); }
+.comic-stage {
+  position: relative;
+  min-height: 7rem;
+  overflow: hidden;
+  border-bottom: 2px solid var(--comic-ink);
+  background: radial-gradient(circle, var(--rule) 1px, transparent 1.7px) 0 0 / 10px 10px;
+}
+.comic-track {
+  position: absolute;
+  inset: auto 8% 30%;
+  border-bottom: 3px dashed var(--comic-ink);
+}
+.comic-slope {
+  left: 12%;
+  bottom: calc(60% - 2.25rem);
+  height: 2.25rem;
+  border: 0;
+  background: var(--comic-ink);
+  clip-path: polygon(0 0, 100% calc(100% - 3px), 100% 100%, 0 3px);
+}
+.comic-piece[data-slope="true"] { bottom: 60%; }
+.comic-stage:has(.comic-slope) { min-height: 9.5rem; }
+.comic-piece {
+  position: absolute;
+  left: 12%;
+  bottom: 30%;
+  display: grid;
+  place-items: center;
+  width: 2.4rem;
+  height: 2.4rem;
+  border: 2px solid #29204f;
+  border-radius: 50%;
+  background: var(--comic-pop);
+  color: #29204f;
+  font-size: 1.45rem;
+  font-weight: 900;
+}
+.comic-piece.box { border-radius: .3rem; }
+.comic-piece.negative { background: #a9dbff; }
+.comic-arrow, .comic-end {
+  position: absolute;
+  color: var(--comic-ink);
+  font-weight: 850;
+  font-size: 1.15rem;
+}
+.comic-arrow { top: .55rem; left: 10%; }
+.comic-end { bottom: .1rem; right: 8%; }
+.comic-demo figcaption { padding: .8rem; }
+.comic-demo figcaption strong { color: var(--comic-ink); }
+.comic-demo button {
+  margin-top: .9rem;
+  padding: .45rem .8rem;
+  background: var(--comic-pop);
+  color: #29204f;
+  border: 2px solid #29204f;
+  font-weight: 800;
+}
+.comic-demo output { display: block; margin-top: .45rem; font-weight: 700; }
+.comic-demo output:empty { display: none; }
