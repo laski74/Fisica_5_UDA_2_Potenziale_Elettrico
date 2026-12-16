@@ -1,3 +1,0 @@
-@media print {
-  .prerequisiti > .sheet > :not(#controllo) { display: none; }
-}
