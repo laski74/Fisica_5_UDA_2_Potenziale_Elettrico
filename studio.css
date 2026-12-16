@@ -89,3 +89,44 @@ main p>b{font:600 1.18em/1.85 "Cambria Math",Georgia,serif}
 .striscia svg text{stroke:none;fill:#192339;text-anchor:middle;font:800 16px system-ui}
 @media(max-width:850px){.striscia>div{grid-template-columns:1fr;max-width:440px;margin:auto}}
 @media print{.striscia{display:none}}
+
+/* Miglioramenti V6: intestazione classe, DSA, quadro rotta, mappa a rami, flashcard 18, verifica concettuale */
+.classe-badge{font-size:.82em;font-weight:700;padding:.22em .6em;border-radius:999px;background:#ffffff1c;border:1px solid #ffffff44;color:#ffda74}
+.print-header{display:none}
+.dsa-verbal,.dsa-steps{display:none}
+body.dsa .dsa-verbal{display:block;margin:-.4rem 0 1rem;padding:.55rem .85rem;border-radius:10px;background:var(--paper);border-left:4px solid var(--accent);font-weight:600}
+body.dsa .dsa-steps{display:block;margin:.6rem 0;padding:.5rem .85rem;border-radius:10px;background:var(--wash);font-size:.93em}
+.route-table-wrap{overflow-x:auto;margin-top:1rem}
+.route-table{width:100%;border-collapse:collapse;font-size:.92em}
+.route-table th,.route-table td{padding:.55rem .65rem;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.route-table th{background:var(--wash);color:var(--accent)}
+.map-filters,.flash-filters{display:flex;flex-wrap:wrap;gap:6px;margin:.75rem 0}
+.map-svg-wrap{overflow-x:auto;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:10px;margin:.75rem 0}
+.map-svg{display:block;width:100%;min-width:680px;height:auto}
+.map-node rect{fill:var(--wash);stroke:var(--line);stroke-width:2}
+.map-node.vec rect{fill:#dff5f0;stroke:#036656}
+.map-node.sca rect{fill:#fff1d6;stroke:#a86b00}
+.map-node.cap rect{fill:#e4efff;stroke:#1a5ca8}
+body.dark .map-node.vec rect{fill:#1d4244;stroke:#8cebd3}
+body.dark .map-node.sca rect{fill:#423620;stroke:#ffda74}
+body.dark .map-node.cap rect{fill:#223854;stroke:#84caff}
+.map-node text{fill:var(--ink);text-anchor:middle;font-family:system-ui,sans-serif}
+.map-node .mn-title{font-size:15px;font-weight:800}
+.map-node .mn-sub{font-size:12px;fill:var(--muted)}
+.map-dim{opacity:.22;transition:opacity .2s}
+.zero-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:1rem 0}
+.zero-cards .paper{margin:0;border-top:4px solid #ee8469}
+.flash-hook{margin-top:.65rem;padding:.45rem .8rem;border-radius:10px;background:#ffffff18;color:var(--gold);font-size:.92em;font-weight:700}
+.flash-print-list{display:none}
+.mc-options{display:grid;gap:6px;margin:.6rem 0}
+.mc-opt{display:flex;align-items:center;gap:8px;padding:.45rem .7rem;border:1px solid var(--line);border-radius:10px;background:var(--wash);cursor:pointer;font-weight:550}
+.mc-opt input{width:18px;height:18px;margin:0;accent-color:var(--accent)}
+@media(max-width:760px){.zero-cards{grid-template-columns:1fr}.classe-badge{display:none}}
+@media print{
+  .print-header{display:block;border-bottom:2px solid #000;padding-bottom:6px;margin-bottom:12px;font-size:11pt}
+  .dsa-verbal,.dsa-steps,.map-filters,.flash-filters,.route-table-wrap{display:none!important}
+  .flash-print-list{display:block!important}
+  .flash-print-list li{margin-bottom:8px;break-inside:avoid}
+  .mc-opt{background:#fff;border:0;padding:2px 0}
+  .mc-opt input{display:inline-block!important}
+}

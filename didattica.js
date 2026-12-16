@@ -34,15 +34,16 @@ document.addEventListener('click',event=>{
 });
 function assignments(l,n){
   const p=percorsi[n-1];
+  const dsaHelp='<div class="dsa-steps"><strong>Guida a passi (DSA/BES):</strong> 1. Scrivi i dati convertiti nel SI (m, C, V). 2. Scrivi prima la formula generale. 3. Sostituisci i numeri con il segno e controlla l’unità finale.</div>';
   const fields=p.campi.map(([text])=>'<label class="blank">'+text+'<input inputmode="decimal" autocomplete="off"><span aria-live="polite"></span></label>').join('');
-  const guided='<article class="step question">'+label('In classe · completa i passaggi')+para(l.guida[0])+fields+
+  const guided='<article class="step question">'+label('In classe · completa i passaggi')+para(l.guida[0])+dsaHelp+fields+
     '<button data-campi="'+n+'">Controlla i campi</button>'+reveal('Un aiuto',l.guida[1])+soluzione(l.guida[2])+'</article>';
   const manual=p.numeri.map(id=>{
     const item=problemi[id];
     const role=[2,3,16,26,40,48].includes(id)?'In classe · autonomia':[6,17,32,46,58].includes(id)?'A casa':[35,38].includes(id)?'Approfondimento facoltativo':'Allenamento sul quaderno';
-    return '<article class="step question">'+label(role)+'<h3>'+bookLink(item.page,'Cutnell · p. '+item.page+' · n. '+id)+'</h3><b>'+item.title+'</b>'+para(item.question)+reveal('Suggerimento',item.hint)+soluzione(item.answer)+'</article>';
+    return '<article class="step question">'+label(role)+'<h3>'+bookLink(item.page,'Cutnell · p. '+item.page+' · n. '+id)+'</h3><b>'+item.title+'</b>'+para(item.question)+dsaHelp+reveal('Suggerimento',item.hint)+soluzione(item.answer)+'</article>';
   }).join('');
-  const tasks=p.extra.map(([q,a],i)=>'<article class="step question">'+label('L'+n+' · '+(i?'Sfida':'Allenamento')+' sul quaderno')+para(q)+soluzione(a)+'</article>').join('');
+  const tasks=p.extra.map(([q,a],i)=>'<article class="step question">'+label('L'+n+' · '+(i?'Sfida':'Allenamento')+' sul quaderno')+para(q)+dsaHelp+soluzione(a)+'</article>').join('');
   return guided+manual+(n===1?exercise('A casa',l.casa):'')+tasks;
 }
 const dialoghiLab = [
@@ -81,7 +82,7 @@ function study(n,section){
     label('L'+n+' · Cutnell · pp. '+l.pagine)+'<h1>'+l.titolo+'</h1>'+
     '<div class="row phases">'+['Da sapere','Come si fa','Ora tocca a te'].map((name,i)=>link('l'+n+'-'+i,name,i===section?'primary':'')).join('')+'</div>'+bookPages(n);
   if(section===0)return title+(n===1?link('prima','Ripassa lavoro, energia e campo'):'')+
-    '<div class="columns"><div>'+box(l.domanda,para(l.storia)+para(l.teoria)+'<div class="law">'+l.legge+'</div>'+para(l.lettura))+'</div><div>'+comic(l.battuta)+'<div id="animazione"></div></div></div>'+
+    '<div class="columns"><div>'+box(l.domanda,para(l.storia)+para(l.teoria)+'<div class="law">'+l.legge+'</div>'+(l.letturaVerbale?'<p class="dsa-verbal"><strong>Lettura a voce:</strong> '+l.letturaVerbale+'</p>':'')+para(l.lettura))+'</div><div>'+comic(l.battuta)+'<div id="animazione"></div></div></div>'+
     strisciaFisica(n)+p.approfondimenti.map(([t,body],i)=>box(t,para(body)+(n===1&&i===0?esempioZaino():figuraFisica(n,i)))).join('')+box('Un esempio concreto',para(l.esempio)+figuraFisica(n,7))+
     link('l'+n+'-1','Come si fa →','primary');
   if(section===1)return title+box('Problema modello',para(p.modello)+figuraFisica(n,n===1?8:n===2?3:n===5?1:9)+'<div id="passi"></div>')+
